@@ -153,6 +153,137 @@ EOF
 )"
 ```
 
+## LeetCode Workflow Diagram
+
+This diagram illustrates `## LeetCode`. The sections above remain the source of truth.
+
+```mermaid
+flowchart TD
+  subgraph idn [Problem Identification]
+    A1[Identify file, ID, title, or URL]
+  end
+
+  subgraph cre [Problem Creation]
+    D0{"Creation requested?"}
+    A2[Create folder and v1 stub]
+  end
+
+  subgraph solve [Problem Solving]
+    U1[User implements the solution]
+    U2["User: Dame el commit para el problema actual"]
+  end
+
+  subgraph scope [Repository Status and Commit Scope Validation]
+    A3[Read status and cached diff]
+    D1{"In scope and no conflict?"}
+    A12[Revalidate same scope]
+    D8{"Scope still valid?"}
+  end
+
+  subgraph name [Solution Versioning and File Naming]
+    A4[Check filenames against File Naming]
+    D2{"More than one version?"}
+  end
+
+  subgraph impl [Implementation and Algorithm Validation]
+    A4b[Read code, suffix, time, and space]
+  end
+
+  subgraph opt [Optimal Solution Designation]
+    A5["Propose _OPTIMAL_ when the code qualifies"]
+  end
+
+  subgraph ren [Rename Proposal and User Confirmation]
+    D3{"Rename required?"}
+    A6[Show proposed rename and stop]
+    U3{"User decision"}
+    A7[Apply approved rename only]
+    S2[Stop: confirmation pending]
+  end
+
+  subgraph link [LeetCode Solution Link Prompt and Validation]
+    D4{"Link already answered?"}
+    A8["Ask exactly: ¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él."]
+    S3[Stop: wait for the answer]
+    D5{"URL matches this problem?"}
+    S4[Stop: report mismatch and wait]
+    A9[Continue without a URL]
+  end
+
+  subgraph readme ["LeetCode/README.md Maintenance"]
+    A10[Update rows and statistics]
+  end
+
+  subgraph order [Solutions Index Ordering and Data Integrity Validation]
+    D6{"Order and integrity OK?"}
+    A11[Move row to the required position]
+    S5[Stop: cannot place the row]
+  end
+
+  subgraph notice [Index Notice]
+    A13[Report indexed files, metadata, and tables]
+  end
+
+  subgraph cmds [Git Commands Generation]
+    A14[Show the two commands]
+  end
+
+  subgraph git [Manual Staging, Signed Commit and Push]
+    U4[User runs git add]
+    U5["User runs git commit -S"]
+    U6[User pushes to GitHub]
+  end
+
+  U0([User request]) --> A1
+  A1 --> D0
+  D0 -->|Yes| A2 --> U1
+  D0 -->|No| U1
+  U1 --> U2 --> A3
+  A3 --> D1
+  D1 -->|No| S1[Stop: outside scope or conflict]
+  S1 -.->|Resume at next step| A4
+  D1 -->|Yes| A4
+  A4 --> D2
+  D2 -->|Yes| A4b --> A5 --> D3
+  D2 -->|No| D3
+  D3 -->|Yes| A6 --> U3
+  U3 -->|Pending| S2
+  S2 -.->|Answer resumes| U3
+  U3 -->|Accept current names| D4
+  U3 -->|Accept rename| A7 --> D4
+  D3 -->|No| D4
+  D4 -->|Not yet| A8 --> S3
+  S3 -.->|Resume without asking again| D4
+  D4 -->|URL| D5
+  D4 -->|No| A9
+  D5 -->|No| S4
+  S4 -.->|Corrected URL| D5
+  D5 -->|Yes| A10
+  A9 --> A10
+  A10 --> D6
+  D6 -->|Out of place| A11 --> D6
+  D6 -->|Cannot place| S5
+  D6 -->|OK| A12
+  A12 --> D8
+  D8 -->|No| S6[Stop: outside scope or conflict]
+  S6 -.->|Resume at next step| A13
+  D8 -->|Yes| A13
+  A13 --> A14 --> U4
+  U4 --> U5 --> U6 --> Done([Published])
+
+  classDef agent fill:#d9e2ec,stroke:#52606d,color:#1c1c1c
+  classDef user fill:#d8efe4,stroke:#2f6f4e,color:#1c1c1c
+  classDef decision fill:#f3ead2,stroke:#7a6840,color:#1c1c1c
+  classDef stopn fill:#f6d6d6,stroke:#8d3b3b,color:#1c1c1c
+  classDef done fill:#e7e7e7,stroke:#666666,color:#1c1c1c
+
+  class A1,A2,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agent
+  class U0,U1,U2,U3,U4,U5,U6 user
+  class D0,D1,D2,D3,D4,D5,D6,D8 decision
+  class S1,S2,S3,S4,S5,S6 stopn
+  class Done done
+```
+
 ## Repository Configuration Commits
 
 Applies to repository changes that are not a problem solution: `AGENTS.md`, `README.md`, other Markdown files, and AI configuration files. Do not run `git add`, `git commit`, or `git push`. Provide two separate commands for the user to copy.
