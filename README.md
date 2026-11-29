@@ -2,6 +2,8 @@
 
 Solutions from multiple Online Judges and Programming Contests. #DataStructures & #Algorithms (DSA).
 
+[LeetCode Solutions](LeetCode/README.md)
+
 ### Counting of Solved Problems:
 
 ![UVa Problems Solved](https://img.shields.io/badge/UVa-94%20AC-red.svg)
