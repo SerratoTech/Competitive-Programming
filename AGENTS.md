@@ -20,6 +20,8 @@ If `git diff --cached --name-status` lists a path outside the scope, or `git sta
 
 ## LeetCode
 
+Follow `## Workflow Diagram Sync`.
+
 ### Problem Identification
 
 Accept the open file, the ID, the title, or the URL. Given a URL or an ID, look up the official LeetCode title and tags. Do not rename an existing problem to a different pattern unless asked to rename that problem.
@@ -68,7 +70,7 @@ Show `git add` only at step 11 of `### Commit Workflow`, after `LeetCode/README.
 
 These rules apply only to `LeetCode/README.md`. They do not apply to the repository root `README.md` or to any other README.
 
-When preparing the commit, update the row for each implementation of that problem. One row per file in `## 📚 Solutions Index` and the same row in `## 🔢 Solutions by ID`. If the approach is new, insert it in `## 🧠 Topics`. Follow `### Solution Ordering`. If a value is missing, write `-`. A valid `LeetCode Solution Link` from the prompt goes in the `LeetCode Solution` column. If the answer is No, that cell stays `-`.
+When preparing the commit, update the row for each implementation of that problem. One row per file in `## 📚 Solutions Index` and the same row in `## 🔢 Solutions by ID`. If the approach is new, insert it in `## 🧠 Topics`. Follow `### Solution Ordering`. If a value is missing, write `-`. A valid `LeetCode Solution Link` from the prompt goes in the `LeetCode Solution` column. If the answer is No, keep a LeetCode Solution URL already recorded in `LeetCode/README.md`. Write `-` only when that cell has no previous link.
 
 Keep `## 📚 Solutions Index`, `## 🧠 Topics`, and `## 🔢 Solutions by ID` in sync. Both indexes contain the same implementations. Metadata shared by both rows matches: difficulty, approach, version, language, time complexity, extra space, `LeetCode Solution`, and `Instagram Post`. `Topic` appears only in `## 📚 Solutions Index`.
 
@@ -108,7 +110,7 @@ Do not run `git add`, `git commit`, or `git push`. Follow this order. Do not pro
 3. Validate each implementation against `### File Naming` and `### Solution Versioning`. If more than one version exists, read each file. If the suffix is missing, propose it from the implementation: `_BFS`, `_DFS`, `_UNION_FIND`, and the equivalent for the algorithm, data structure, technique, or heuristic used. Verify that the syntax and the implementation match the algorithm named by the suffix. Compare time and space complexity. When possible, confirm from public sources which solution LeetCode expects within its limits. Propose `_OPTIMAL_` only for the file whose code implements that solution, after the version and before the tags. If no file implements that solution, propose `_OPTIMAL_` for the most efficient file whose implementation is correct. Do not add this suffix when only one version exists.
 4. If a rename is required, show it and stop. If the user accepts the current format, validation passes with the current names.
 5. If the user accepts the rename, rename the files first. Validation then passes with the new names. Do not rename anything the user has not approved.
-6. If the user has not provided a LeetCode Solution Link and has not answered No, ask exactly: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Stop and wait. Do not provide the commands in that turn. If a URL is provided, verify that it matches this problem and the current solution. If it does not match, report the mismatch and wait. If the answer is No, continue without a URL.
+6. If the user has not provided a LeetCode Solution Link and has not answered No, ask exactly: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Stop and wait. Do not provide the commands in that turn. If a URL is provided, verify that it matches this problem and the current solution. If it does not match, report the mismatch and wait. If the answer is No, continue without a new URL: keep a recorded link, or write `-` when none exists, as defined in `### README Maintenance`.
 7. Update `LeetCode/README.md` as defined in `### README Maintenance`, including its statistics. Insert rows according to `### Solution Ordering`.
 8. Verify `### Solution Ordering` and the integrity rules in `### README Maintenance`. If a row or an approach is out of place, move it to the stated position. If you cannot place it, stop.
 9. Run `## Repository Safety` again for the same scope.
@@ -153,9 +155,15 @@ EOF
 )"
 ```
 
+## Workflow Diagram Sync
+
+Use this section from `## LeetCode` and from `## LeetCode Workflow Diagram`.
+
+`## LeetCode` is the source of truth for creating, solving, and committing a LeetCode problem. `## LeetCode Workflow Diagram` illustrates that text. If `## LeetCode` changes, update the diagram in the same edit so it follows the text: the same order, decisions, stops, and resume paths. Do not change the textual workflow to match the diagram.
+
 ## LeetCode Workflow Diagram
 
-This diagram illustrates `## LeetCode`. The sections above remain the source of truth.
+This diagram illustrates `## LeetCode`. Follow `## Workflow Diagram Sync`.
 
 ```mermaid
 flowchart TD
@@ -207,7 +215,7 @@ flowchart TD
     S3[Stop: wait for the answer]
     D5{"URL matches this problem?"}
     S4[Stop: report mismatch and wait]
-    A9[Continue without a URL]
+    A9["No: keep the recorded link, or -"]
   end
 
   subgraph readme ["LeetCode/README.md Maintenance"]
