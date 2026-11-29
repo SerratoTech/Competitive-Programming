@@ -1,81 +1,87 @@
 # Competitive Programming
 
-Repositorio personal de soluciones de programación competitiva, estructuras de datos y algoritmos. Cada juez o concurso tiene su carpeta en la raíz: `LeetCode/`, `CODEFORCES/`, `UVa/`, `SPOJ/`, `omegaUp/`, `Project-Euler-Solutions/` y otras. Un problema suele vivir en su propia carpeta, con una o más versiones de la solución y, a veces, casos de prueba en `in/` y `out/`.
+Personal repository of competitive-programming solutions, data structures, and algorithms. Each judge or contest has a root folder: `LeetCode/`, `CODEFORCES/`, `UVa/`, `SPOJ/`, `omegaUp/`, `Project-Euler-Solutions/`, and others. A problem usually lives in its own folder, with one or more solution versions and sometimes test cases in `in/` and `out/`.
 
-Este archivo es el contexto inicial al abrir el repo clonado en un IDE o editor con AI. Las reglas de `## LeetCode` aplican solo a LeetCode, y solo cuando se piden. `## Commits de configuración` aplica a cambios del repo que no son la solución de un problema. En las demás carpetas, sigue el patrón que ya existe y no lo cambies salvo que se pida.
+This file is the initial context when an AI IDE or editor opens the cloned repo.
+
+- `## LeetCode` applies only to LeetCode, and only when asked.
+- `## Repository Configuration Commits` applies to repo changes that are not a problem solution.
+- In every other folder, follow the existing pattern. Do not change it unless asked.
 
 ## LeetCode
 
-### Identificar el problema
+### Identify the Problem
 
-Acepta el archivo abierto, el ID, el título o el link. Con un link o un ID, consulta el título y los tags oficiales de LeetCode. No renombres problemas viejos con otro patrón, salvo que te lo pidan para ese problema.
+Accept the open file, the ID, the title, or the link. With a link or an ID, look up the official LeetCode title and tags. Do not rename old problems to another pattern unless asked for that problem.
 
-### Crear
+### Create
 
 `Crea la carpeta y archivo inicial para el problema de LeetCode: {link, ID o título}`
 
-- Carpeta: `LeetCode/{id}-{slug}/`
-- Archivo inicial: `{id}-{slug}-v1.py`
-- El slug es el título oficial en minúsculas, con palabras unidas por `-`. El separador entre el ID y el slug es `-`.
-- Python 3. Stub con `class Solution`, el método del problema y un `main` mínimo.
+- Folder: `LeetCode/{id}-{slug}/`
+- Initial file: `{id}-{slug}-v1.py`
+- The slug is the official title in lowercase, with words joined by `-`. The separator between the ID and the slug is `-`.
+- Python 3. Stub with `class Solution`, the problem method, and a minimal `main`.
 
-### Versiones y formato
+### Versions and Format
 
-Al añadir o renombrar una versión:
+When adding or renaming a version:
 
 `{id}-{slug}-v1_BFS.py`
 
 `{id}-{slug}-v3_OPTIMAL_UNION_FIND.py`
 
-- Versión: `-v1`, `-v2`, `-v3`, `-v3-2`, `-v4`, `-v4-1`, `-v4-2`, `-v4-3`, `-v5`. La base es `-v{n}` y la variante es `-v{n}-{k}`.
-- Algoritmo al final, en mayúsculas, unido con `_`: `_BFS`, `_DFS`, `_UNION_FIND`. El sufijo nombra el algoritmo, la estructura de datos, la técnica o la heurística usada.
-- `_OPTIMAL_` marca una sola versión, y solo si su código implementa esa solución. Solo se asigna cuando hay más de una (`v1`, `v2`, `v3-2`, …). Va después de la versión y antes de los tags: `-v3_OPTIMAL_UNION_FIND`, `-v3-2_OPTIMAL_DFS`.
-- Con una sola versión y sin algoritmo definido, el archivo se queda en `-v1.py`. No lleva `_OPTIMAL_`.
+- Version: `-v1`, `-v2`, `-v3`, `-v3-2`, `-v4`, `-v4-1`, `-v4-2`, `-v4-3`, `-v5`. The base is `-v{n}` and the variant is `-v{n}-{k}`.
+- Algorithm at the end, uppercase, joined with `_`: `_BFS`, `_DFS`, `_UNION_FIND`. The suffix names the algorithm, data structure, technique, or heuristic used.
+- `_OPTIMAL_` marks one version, and only if its code implements that solution. It is assigned only when there is more than one (`v1`, `v2`, `v3-2`, ...). It goes after the version and before the tags: `-v3_OPTIMAL_UNION_FIND`, `-v3-2_OPTIMAL_DFS`.
+- With a single version and no defined algorithm, the file stays `-v1.py`. It does not get `_OPTIMAL_`.
 
-Antes de actualizar `LeetCode/README.md`, revisa `git diff --cached --name-only`. Solo considera las implementaciones que ya están con `git add`: son las que se van a comitear y subir a GitHub. No agregues una fila para un archivo sin `git add`, ni dejes en el índice una solución que no esté comiteada y pusheada. No ejecutes `git add`.
+### README
 
-Al agregar o modificar una implementación que ya esté en ese listado, actualiza su fila en `LeetCode/README.md`. Una fila por archivo. Inserta la fila en `## 📚 Solutions Index` y, si el enfoque es nuevo, su lugar en `## 🧠 Topics` según `### Orden`. Agrega la misma fila a `## 🔢 Solutions by ID`, ordenada solo por ID y después por versión. Si un dato no existe, la celda queda en `-`. El `LeetCode Solution Link` del prompt, cuando es válido, va en la columna `LeetCode Solution`. Si la respuesta es No, esa celda queda en `-`.
+Before updating `LeetCode/README.md`, check `git diff --cached --name-only`. Consider only implementations already staged with `git add`: those are the ones that will be committed and pushed to GitHub. Do not add a row for a file without `git add`, and do not leave in the index a solution that is not committed and pushed. Do not run `git add`.
 
-### Orden
+When adding or modifying an implementation that is already in that list, update its row in `LeetCode/README.md`. One row per file. Insert the row in `## 📚 Solutions Index` and, if the approach is new, its place in `## 🧠 Topics`, both according to `### Order`. Add the same row to `## 🔢 Solutions by ID`, ordered only by ID and then by version. If a value does not exist, the cell is `-`. A valid `LeetCode Solution Link` from the prompt goes in the `LeetCode Solution` column. If the answer is No, that cell stays `-`.
 
-Fuente de verdad del orden de `LeetCode/README.md`. Las tablas de `## 📚 Solutions Index` y la lista de `## 🧠 Topics` siguen los puntos 1 a 5. `## 🔢 Solutions by ID` es la excepción del punto 6.
+### Order
 
-1. **Grupo:** técnica, estructura de datos, algoritmo y después heurística. En el README los títulos son Techniques, Data Structures, Algorithms y Heuristics.
-2. **Tópico:** dentro del grupo, del que aprende un principiante al de un experto: Math, Strings, Arrays, Matrices, Linked Lists, Sorting, Trees, Graphs, Geometry, Discrete Maths. Es el tema principal del problema, el mismo en todas sus versiones, y va en la columna `Topic`. Un tópico nuevo se inserta en esta lista donde correspondería aprenderlo. No inventes un tópico que el problema no tenga.
-3. **Enfoque:** dentro del tópico, del más inicial para un principiante al más difícil. Un enfoque nuevo se inserta en ese lugar, en la tabla y en `## 🧠 Topics`. No lo dejes al final si pertenece antes. No inventes enfoques que el índice no tenga. El mismo enfoque puede repetirse en un tópico posterior.
-4. **Dificultad:** dentro de un enfoque, Easy, después Medium y después Hard.
-5. **Desempate:** mismo tópico, enfoque y dificultad, por ID y después por versión. Una fila sin número de versión va primero. `v2` va antes de `v2-2`. **optimal** no cambia este orden. Si el ID y la versión también empatan, conserva el orden relativo actual.
-6. **Índice por ID:** `## 🔢 Solutions by ID` es una sola tabla, en su propia sección. Tiene las mismas implementaciones y no lleva la columna `Topic`. Su único orden es ID y después versión. No la reagrupes por grupo, tópico ni enfoque.
+Source of truth for the order of `LeetCode/README.md`. The tables in `## 📚 Solutions Index` and the list in `## 🧠 Topics` follow points 1 to 5. `## 🔢 Solutions by ID` is the exception in point 6.
+
+1. **Group:** technique, data structure, algorithm, then heuristic. In the README the headings are Techniques, Data Structures, Algorithms, and Heuristics.
+2. **Topic:** within the group, from what a beginner learns to what an expert learns: Math, Strings, Arrays, Matrices, Linked Lists, Sorting, Trees, Graphs, Geometry, Discrete Maths. It is the problem's main subject, the same in every version, and it goes in the `Topic` column. Insert a new topic in this list where it would be learned. Do not invent a topic the problem does not have.
+3. **Approach:** within the topic, from the most beginner-level to the hardest. Insert a new approach in that place, in the table and in `## 🧠 Topics`. Do not leave it at the end if it belongs earlier. Do not invent an approach the index does not have. The same approach may repeat under a later topic.
+4. **Difficulty:** within an approach, Easy, then Medium, then Hard.
+5. **Tie:** same topic, approach, and difficulty, by ID and then by version. A row without a version number comes first. `v2` comes before `v2-2`. **optimal** does not change this order. If the ID and the version also match, keep the current relative order.
+6. **ID index:** `## 🔢 Solutions by ID` is one table, in its own section. It has the same implementations and does not include the `Topic` column. Its only order is ID, then version. Do not regroup it by group, topic, or approach.
 
 ### Commit
 
 `Dame el commit para el problema actual`
 
-Nunca ejecutes `git add` ni `git commit`. Ni siquiera cuando el validador ya pasó. Solo muestra los dos comandos para copiar y pegar, y solo después de que el validador pase. Antes de eso, valida:
+Never run `git add` or `git commit`. Not even after the validator passes. Show the two commands to copy and paste, and only after the validator passes. Before that, validate:
 
-1. La carpeta es `LeetCode/{id}-{slug}/` y cada archivo es `{id}-{slug}-v{n}.py`, `{id}-{slug}-v{n}-{k}.py` o `{id}-{slug}-v{n}_OPTIMAL_{TAG}.py`.
-2. Si hay más de una versión, lee cada archivo. Si falta el sufijo, proponlo a partir del contenido: `_BFS`, `_DFS`, `_UNION_FIND`, y el equivalente para el algoritmo, la estructura de datos, la técnica o la heurística usada.
-3. Con más de una versión, lee el código y verifica que la sintaxis y la implementación correspondan al algoritmo del sufijo. Compara tiempo y memoria. Si se puede, consulta la web para afirmar cuál es la solución óptima que LeetCode espera en sus límites. Propón `_OPTIMAL_` solo en el archivo cuyo contenido es realmente esa solución, después de la versión y antes de los tags. Si ninguno lo es, propón `_OPTIMAL_` en la más eficiente cuyo código sí está bien implementado. Una sola versión no recibe este sufijo.
-4. Si algo no cumple, muestra el renombre propuesto y detente. No entregues los comandos.
-5. Si el usuario dice que el formato actual está bien, el validador pasa con los nombres actuales.
-6. Si acepta el cambio, renombra primero. El validador pasa con los nombres nuevos.
-7. Con el validador superado, si el usuario aún no dio un LeetCode Solution Link, pregunta exactamente: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Detente y espera la respuesta. No entregues los comandos en ese turno.
-8. Si da un enlace, valida que corresponda a este problema y a la solución actual. Si no corresponde, dilo y espera. Si responde No, sigue sin enlace. Revisa `git diff --cached --name-only`. Si la implementación no está agregada, no actualices `LeetCode/README.md` y dile que primero haga `git add` de esos archivos. Si ya está agregada, actualiza su fila e insértala según `### Orden`.
-9. Lee `### Orden` en este archivo. Verifica que las tablas de `## 📚 Solutions Index` y la lista de `## 🧠 Topics` siguen los puntos 1 a 5, y que `## 🔢 Solutions by ID` sigue el punto 6. Si una fila o un enfoque está fuera de lugar, muévelo a la posición que indica. Si no puedes ubicarlo, detente. Con el orden cumplido, entrega los dos comandos para copiar y pegar. No los ejecutes.
+1. The folder is `LeetCode/{id}-{slug}/` and each file is `{id}-{slug}-v{n}.py`, `{id}-{slug}-v{n}-{k}.py`, or `{id}-{slug}-v{n}_OPTIMAL_{TAG}.py`.
+2. If there is more than one version, read each file. If the suffix is missing, propose it from the content: `_BFS`, `_DFS`, `_UNION_FIND`, and the equivalent for the algorithm, data structure, technique, or heuristic used.
+3. With more than one version, read the code and check that the syntax and the implementation match the suffix algorithm. Compare time and memory. If possible, check the web for the optimal solution LeetCode expects within its limits. Propose `_OPTIMAL_` only on the file whose content really is that solution, after the version and before the tags. If none is, propose `_OPTIMAL_` on the most efficient one whose code is correctly implemented. A single version does not get this suffix.
+4. If something does not comply, show the proposed rename and stop. Do not deliver the commands.
+5. If the user says the current format is fine, the validator passes with the current names.
+6. If the user accepts the change, rename first. The validator passes with the new names.
+7. Once the validator has passed, if the user has not yet given a LeetCode Solution Link, ask exactly: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Stop and wait for the answer. Do not deliver the commands on that turn.
+8. If a link is given, check that it matches this problem and the current solution. If it does not, say so and wait. If the answer is No, continue without a link. Check `git diff --cached --name-only`. If the implementation is not staged, do not update `LeetCode/README.md` and tell the user to `git add` those files first. If it is staged, update its row and insert it according to `### Order`.
+9. Read `### Order` in this file. Check that the tables in `## 📚 Solutions Index` and the list in `## 🧠 Topics` follow points 1 to 5, and that `## 🔢 Solutions by ID` follows point 6. If a row or an approach is out of place, move it to the position indicated. If you cannot place it, stop. Once the order is satisfied, deliver the two commands to copy and paste. Do not run them.
 
-Un problema por commit: su carpeta y `LeetCode/README.md`. Sin enlace, el mensaje es una sola línea y no hay línea en blanco antes de `EOF`. Con un enlace válido, deja una línea en blanco y agrega `LeetCode Solution Link:`. No dejes otra línea en blanco antes de `EOF`.
+One problem per commit: its folder and `LeetCode/README.md`. Without a link, the message is a single line and there is no blank line before `EOF`. With a valid link, leave one blank line and add `LeetCode Solution Link:`. Do not leave another blank line before `EOF`.
 
 `LeetCode - SOLVED PROBLEM: {id}. {Título} (Lang: Python3 - v1, v2 & OPTIMAL SOLUTION v3) [#Tag][#Tag].`
 
-- Las versiones salen de los archivos, en orden numérico (`v1`, `v2`, `v3-2`). `_OPTIMAL_` no cambia ese orden.
-- Con varias versiones, `OPTIMAL SOLUTION` nombra la que lleva `_OPTIMAL_`. Con una sola versión, lista esa versión y no agregues `OPTIMAL SOLUTION`.
-- Los tags son los temas de LeetCode de los algoritmos presentes, en PascalCase y sin espacios.
+- Versions come from the files, in numeric order (`v1`, `v2`, `v3-2`). `_OPTIMAL_` does not change that order.
+- With several versions, `OPTIMAL SOLUTION` names the one that has `_OPTIMAL_`. With a single version, list that version and do not add `OPTIMAL SOLUTION`.
+- Tags are the LeetCode topics of the algorithms present, in PascalCase and without spaces.
 
 ```bash
 git add LeetCode/{id}-{slug} LeetCode/README.md
 ```
 
-Sin enlace:
+Without a link:
 
 ```bash
 git commit -S -m "$(cat <<'EOF'
@@ -84,7 +90,7 @@ EOF
 )"
 ```
 
-Con enlace válido:
+With a valid link:
 
 ```bash
 git commit -S -m "$(cat <<'EOF'
@@ -95,17 +101,17 @@ EOF
 )"
 ```
 
-## Commits de configuración
+## Repository Configuration Commits
 
-Aplica a cambios del repo que no son la solución de un problema: `AGENTS.md`, `README.md`, otros Markdown y archivos de configuración de AI. No ejecutes `git add` ni `git commit`. Entrega dos comandos separados, listos para copiar.
+Applies to repo changes that are not a problem solution: `AGENTS.md`, `README.md`, other Markdown, and AI configuration files. Do not run `git add` or `git commit`. Deliver two separate commands, ready to copy.
 
-El mensaje es una sola línea y no hay línea en blanco antes de `EOF`. Empieza con `Add` si el archivo es nuevo, o con `Update` si ya existía. La ruta va entre comillas simples. Después va `with`, el nombre del cambio en Title Case y un punto final. Todo verbo de cambio va en mayúscula inicial, también cuando no es la primera palabra: `Add`, `Update`, `Fix`, `Remove`, `Delete`, `Modify`. Si la conjunción final del texto es `, and`, escríbela `&`.
+The message is a single line and there is no blank line before `EOF`. Start with `Add` if the file is new, or `Update` if it already existed. The path goes in single quotes. Then `with`, the change name in Title Case, and a final period. Every change verb is capitalized, including when it is not the first word: `Add`, `Update`, `Fix`, `Remove`, `Delete`, `Modify`. If the final conjunction of the text is `, and`, write it as `&`.
 
 `Add 'AGENTS.md' with Repo Context and LeetCode Workflow.`
 
 `Update 'AGENTS.md' with Optimal Check and Fix LeetCode #1971 file v3 suffix from 3b04903.`
 
-Si el cambio corrige un archivo que ya entró en un commit, cita el hash de ese commit para que GitHub lo enlace. El `git add` incluye solo los archivos de este cambio.
+If the change fixes a file that already landed in a commit, cite that commit hash so GitHub links it. The `git add` includes only the files of this change.
 
 ```bash
 git add AGENTS.md
