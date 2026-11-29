@@ -44,9 +44,10 @@ Nunca ejecutes `git add` ni `git commit`. Ni siquiera cuando el validador ya pas
 4. Si algo no cumple, muestra el renombre propuesto y detente. No entregues los comandos.
 5. Si el usuario dice que el formato actual está bien, el validador pasa con los nombres actuales.
 6. Si acepta el cambio, renombra primero. El validador pasa con los nombres nuevos.
-7. Con el validador superado, entrega los dos comandos para copiar y pegar. No los ejecutes.
+7. Con el validador superado, si el usuario aún no dio un LeetCode Solution Link, pregunta exactamente: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Detente y espera la respuesta. No entregues los comandos en ese turno.
+8. Si da un enlace, valida que corresponda a este problema y a la solución actual. Si no corresponde, dilo y espera. Si responde No, sigue sin enlace. Solo entonces entrega los dos comandos para copiar y pegar. No los ejecutes.
 
-Un problema por commit, solo su carpeta. El mensaje es una sola línea, sin línea en blanco antes de `EOF`.
+Un problema por commit, solo su carpeta. Sin enlace, el mensaje es una sola línea y no hay línea en blanco antes de `EOF`. Con un enlace válido, deja una línea en blanco y agrega `LeetCode Solution Link:`. No dejes otra línea en blanco antes de `EOF`.
 
 `LeetCode - SOLVED PROBLEM: {id}. {Título} (Lang: Python3 - v1, v2 & OPTIMAL SOLUTION v3) [#Tag][#Tag].`
 
@@ -58,9 +59,22 @@ Un problema por commit, solo su carpeta. El mensaje es una sola línea, sin lín
 git add LeetCode/{id}-{slug}
 ```
 
+Sin enlace:
+
 ```bash
 git commit -S -m "$(cat <<'EOF'
 LeetCode - SOLVED PROBLEM: {id}. {Título} (Lang: Python3 - v1, v2 & OPTIMAL SOLUTION v3) [#Tag][#Tag].
+EOF
+)"
+```
+
+Con enlace válido:
+
+```bash
+git commit -S -m "$(cat <<'EOF'
+LeetCode - SOLVED PROBLEM: {id}. {Título} (Lang: Python3 - v1, v2 & OPTIMAL SOLUTION v3) [#Tag][#Tag].
+
+LeetCode Solution Link: {solution_url}
 EOF
 )"
 ```
