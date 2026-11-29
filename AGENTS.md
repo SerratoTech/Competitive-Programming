@@ -8,6 +8,16 @@ This file is the initial context when an AI IDE or editor opens the cloned repos
 - `## Repository Configuration Commits` applies to repository changes that are not a problem solution.
 - For every other directory, follow the existing pattern. Change it only when asked.
 
+## Repository Safety
+
+Use this section from `### Commit Workflow` and from `## Repository Configuration Commits`.
+
+Read `git status --short` and `git diff --cached --name-status`. Do not run `git add`, `git commit`, `git push`, or any command that reverts or discards the user's changes.
+
+The commands may include only the files in the requested scope. Leave every other change untouched, including untracked files outside that scope.
+
+If `git diff --cached --name-status` lists a path outside the scope, or `git status --short` shows an unmerged path, tell the user what is outside the scope and stop. Do not provide the commands.
+
 ## LeetCode
 
 ### Problem Identification
@@ -25,39 +35,62 @@ Accept the open file, the ID, the title, or the URL. Given a URL or an ID, look 
 
 ### File Naming
 
-When adding or renaming a version:
+This section is the only source of truth for LeetCode solution filenames. `### Solution Versioning` and `### Commit Workflow` use it. Do not restate the patterns elsewhere.
+
+When adding or renaming a version, the file is one of:
+
+```text
+{id}-{slug}-v{n}.py
+{id}-{slug}-v{n}-{k}.py
+{id}-{slug}-v{n}_{TAG}.py
+{id}-{slug}-v{n}-{k}_{TAG}.py
+{id}-{slug}-v{n}_OPTIMAL_{TAG}.py
+{id}-{slug}-v{n}-{k}_OPTIMAL_{TAG}.py
+```
 
 `{id}-{slug}-v1_BFS.py`
 
 `{id}-{slug}-v3_OPTIMAL_UNION_FIND.py`
 
-- Append the algorithm suffix in uppercase, joined by `_`: `_BFS`, `_DFS`, `_UNION_FIND`. The suffix names the algorithm, data structure, technique, or heuristic.
+- `{TAG}` is the algorithm suffix, uppercase, joined by `_`: `_BFS`, `_DFS`, `_UNION_FIND`. It names the algorithm, data structure, technique, or heuristic.
 - If there is a single version and no defined algorithm, keep the file at `-v1.py`. Do not add `_OPTIMAL_`.
 
 ### Solution Versioning
 
 - Version: `-v1`, `-v2`, `-v3`, `-v3-2`, `-v4`, `-v4-1`, `-v4-2`, `-v4-3`, `-v5`. The base is `-v{n}` and the variant is `-v{n}-{k}`.
-- Apply `_OPTIMAL_` to exactly one version, and only when its code implements that solution. Assign it only when more than one version exists (`v1`, `v2`, `v3-2`, ...). Place it after the version and before the tags: `-v3_OPTIMAL_UNION_FIND`, `-v3-2_OPTIMAL_DFS`.
+- Apply `_OPTIMAL_` to exactly one version, and only when its code implements that solution. Assign it only when more than one version exists (`v1`, `v2`, `v3-2`, ...). Place it after the version and before the tags: `-v3_OPTIMAL_UNION_FIND`, `-v3-2_OPTIMAL_DFS`. The filename then matches `### File Naming`.
 
 ### Staging
 
-When the user asks for the commit of the current LeetCode problem, update `LeetCode/README.md` before showing the commands. Include only the implementations of that problem. Do not add a row for any other file that is not part of that commit, including a file that is not committed and pushed. The notice for that update is `### Index Notice`, called from `### Commit Workflow`. Do not run `git add` or `git commit`. The user runs `git add` after the README is updated, then the suggested `git commit`, and then pushes to GitHub.
+Show `git add` only at step 11 of `### Commit Workflow`, after `LeetCode/README.md` is updated. The command includes `LeetCode/{id}-{slug}` and `LeetCode/README.md`, and no other path. Follow `## Repository Safety`. The user runs that `git add`, then the suggested `git commit`, and then pushes to GitHub.
 
 ### README Maintenance
 
-When preparing that commit, update the row for each implementation of the problem in `LeetCode/README.md`. One row per file. Insert the row in `## 📚 Solutions Index`. If the approach is new, insert it in `## 🧠 Topics`. Follow `### Solution Ordering` for both. Add the same row to `## 🔢 Solutions by ID`, ordered only by ID and then by version. If a value is missing, write `-`. A valid `LeetCode Solution Link` from the prompt goes in the `LeetCode Solution` column. If the answer is No, that cell stays `-`.
+These rules apply only to `LeetCode/README.md`. They do not apply to the repository root `README.md` or to any other README.
+
+When preparing the commit, update the row for each implementation of that problem. One row per file in `## 📚 Solutions Index` and the same row in `## 🔢 Solutions by ID`. If the approach is new, insert it in `## 🧠 Topics`. Follow `### Solution Ordering`. If a value is missing, write `-`. A valid `LeetCode Solution Link` from the prompt goes in the `LeetCode Solution` column. If the answer is No, that cell stays `-`.
+
+Keep `## 📚 Solutions Index`, `## 🧠 Topics`, and `## 🔢 Solutions by ID` in sync. Both indexes contain the same implementations. Metadata shared by both rows matches: difficulty, approach, version, language, time complexity, extra space, `LeetCode Solution`, and `Instagram Post`. `Topic` appears only in `## 📚 Solutions Index`.
+
+Match a row by its source path. If that path already has a row, update it in place. Do not append a second row. After an approved rename, replace the old path in both indexes. After a removal, delete the row for that path from both indexes and remove an approach from `## 🧠 Topics` when no row still uses it.
+
+Keep an existing LeetCode or Instagram URL unless the user explicitly changes or removes it, or supplies a new valid `LeetCode Solution Link` for that solution.
+
+Update every existing statistic in `LeetCode/README.md` from the rows that remain after this edit, using the definitions already stated in `LeetCode/README.md`: implementations already indexed, plus the files in this commit, and minus rows removed for this commit. Do not count a file that is outside the commit. If the same input would write the same rows and statistics, leave `LeetCode/README.md` unchanged.
+
+Do not invent metadata, complexities, algorithms, or links.
 
 ### Index Notice
 
-`### Commit Workflow` calls this section once, after the `LeetCode/README.md` rows are updated and ordered, and before the commands.
+`### Commit Workflow` calls this section once, at step 10, after `LeetCode/README.md` is updated and checked, and before the commands.
 
-Tell the user which files are being indexed, and in which table, so each step of the README update is explicit. For the problem, state the directory, the ID, the title, and the commit tags. For each implementation, state the file, the version, and the metadata written in the row: difficulty, topic, approach, language, time complexity, extra space, `LeetCode Solution`, and `Instagram Post`. Name the table that receives the row: `## 📚 Solutions Index`, `## 🧠 Topics` when the approach is new, and `## 🔢 Solutions by ID`. Do not report a value that is not in the row or in the commit message.
+Tell the user which files are being indexed, and in which table. For the problem, state the directory, the ID, the title, and the commit tags. For each implementation, state the file, the version, and the metadata written in the row: difficulty, topic, approach, language, time complexity, extra space, `LeetCode Solution`, and `Instagram Post`. Name the table that receives the row: `## 📚 Solutions Index`, `## 🧠 Topics` when the approach is new, and `## 🔢 Solutions by ID`. Do not report a value that is not in the row or in the commit message.
 
 ### Solution Ordering
 
 `### Solution Ordering` is the source of truth for the order of `LeetCode/README.md`. The tables in `## 📚 Solutions Index` and the list in `## 🧠 Topics` follow points 1 to 5. `## 🔢 Solutions by ID` is the exception in point 6.
 
-1. **Group:** technique, data structure, algorithm, then heuristic. In the README the headings are Techniques, Data Structures, Algorithms, and Heuristics.
+1. **Group:** technique, data structure, algorithm, then heuristic. In `LeetCode/README.md` the headings are Techniques, Data Structures, Algorithms, and Heuristics.
 2. **Topic:** within the group, from beginner to expert: Math, Strings, Arrays, Matrices, Linked Lists, Sorting, Trees, Graphs, Geometry, Discrete Maths. It is the problem's main subject, the same in every version, and it goes in the `Topic` column. Insert a new topic where it belongs in that sequence. Do not invent a topic that the problem does not use.
 3. **Approach:** within the topic, from the first approach a beginner learns to the hardest. Insert a new approach there, in the table and in `## 🧠 Topics`. Do not append it if it belongs earlier. Do not invent an approach the index does not have. The same approach may repeat under a later topic.
 4. **Difficulty:** within an approach, Easy, then Medium, then Hard.
@@ -68,19 +101,27 @@ Tell the user which files are being indexed, and in which table, so each step of
 
 `Dame el commit para el problema actual`
 
-Do not run `git add` or `git commit`, including after validation passes. After validation passes, show the two commands for the user to copy. Validate first:
+Do not run `git add`, `git commit`, or `git push`. Follow this order. Do not provide the commands before step 11.
 
-1. The folder is `LeetCode/{id}-{slug}/` and each file is `{id}-{slug}-v{n}.py`, `{id}-{slug}-v{n}-{k}.py`, or `{id}-{slug}-v{n}_OPTIMAL_{TAG}.py`.
-2. If more than one version exists, read each file. If the suffix is missing, propose it from the implementation: `_BFS`, `_DFS`, `_UNION_FIND`, and the equivalent for the algorithm, data structure, technique, or heuristic used.
-3. With more than one version, read the code and verify that the syntax and the implementation match the algorithm named by the suffix. Compare time and space complexity. When possible, confirm from public sources which solution LeetCode expects within its limits. Propose `_OPTIMAL_` only for the file whose code implements that solution, after the version and before the tags. If no file implements that solution, propose `_OPTIMAL_` for the most efficient file whose implementation is correct. Do not add this suffix when only one version exists.
-4. If a requirement is not met, show the proposed rename and stop. Do not provide the commands.
-5. If the user accepts the current format, validation passes with the current names.
-6. If the user accepts the rename, rename the files first. Validation then passes with the new names.
-7. After validation passes, if the user has not provided a LeetCode Solution Link, ask exactly: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Stop and wait. Do not provide the commands in that turn.
-8. If the user provides a URL, verify that it matches this problem and the current solution. If it does not match, report the mismatch and wait. If the answer is No, continue without a URL. Update the row in `LeetCode/README.md` and insert it according to `### Solution Ordering`. Do this before providing the commands.
-9. Read `### Solution Ordering` in this file. Verify that the tables in `## 📚 Solutions Index` and the list in `## 🧠 Topics` follow points 1 to 5, and that `## 🔢 Solutions by ID` follows point 6. If a row or an approach is out of place, move it to the stated position. If you cannot place it, stop. When the order matches, follow `### Index Notice`, then provide the two commands to copy. Do not run them.
+1. Identify the problem, as defined in `### Problem Identification`.
+2. Inspect the repository with `## Repository Safety`. The scope is `LeetCode/{id}-{slug}/` and `LeetCode/README.md`.
+3. Validate each implementation against `### File Naming` and `### Solution Versioning`. If more than one version exists, read each file. If the suffix is missing, propose it from the implementation: `_BFS`, `_DFS`, `_UNION_FIND`, and the equivalent for the algorithm, data structure, technique, or heuristic used. Verify that the syntax and the implementation match the algorithm named by the suffix. Compare time and space complexity. When possible, confirm from public sources which solution LeetCode expects within its limits. Propose `_OPTIMAL_` only for the file whose code implements that solution, after the version and before the tags. If no file implements that solution, propose `_OPTIMAL_` for the most efficient file whose implementation is correct. Do not add this suffix when only one version exists.
+4. If a rename is required, show it and stop. If the user accepts the current format, validation passes with the current names.
+5. If the user accepts the rename, rename the files first. Validation then passes with the new names. Do not rename anything the user has not approved.
+6. If the user has not provided a LeetCode Solution Link and has not answered No, ask exactly: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Stop and wait. Do not provide the commands in that turn. If a URL is provided, verify that it matches this problem and the current solution. If it does not match, report the mismatch and wait. If the answer is No, continue without a URL.
+7. Update `LeetCode/README.md` as defined in `### README Maintenance`, including its statistics. Insert rows according to `### Solution Ordering`.
+8. Verify `### Solution Ordering` and the integrity rules in `### README Maintenance`. If a row or an approach is out of place, move it to the stated position. If you cannot place it, stop.
+9. Run `## Repository Safety` again for the same scope.
+10. Follow `### Index Notice`.
+11. Provide the two commands to copy. Do not run them.
 
-Commit one problem at a time: its folder and `LeetCode/README.md`. Without a URL, the message is a single line and there is no blank line before `EOF`. With a valid URL, leave one blank line and add `LeetCode Solution Link:`. Do not leave another blank line before `EOF`.
+Stop when a required rename is not yet accepted, the solution URL does not match, `## Repository Safety` stops the workflow, or a row cannot be placed. Do not provide the commands.
+
+Resume when the user answers the prompt that stopped the workflow. Continue at the next step. Do not ask a prompt the user has already answered.
+
+Finish when step 11 has shown the two commands.
+
+Commit one problem at a time: its directory and `LeetCode/README.md`. Without a URL, the message is a single line and there is no blank line before `EOF`. With a valid URL, leave one blank line and add `LeetCode Solution Link:`. Do not leave another blank line before `EOF`.
 
 `LeetCode - SOLVED PROBLEM: {id}. {Título} (Lang: Python3 - v1, v2 & OPTIMAL SOLUTION v3) [#Tag][#Tag].`
 
@@ -114,7 +155,9 @@ EOF
 
 ## Repository Configuration Commits
 
-Applies to repository changes that are not a problem solution: `AGENTS.md`, `README.md`, other Markdown files, and AI configuration files. Do not run `git add` or `git commit`. Provide two separate commands for the user to copy.
+Applies to repository changes that are not a problem solution: `AGENTS.md`, `README.md`, other Markdown files, and AI configuration files. Do not run `git add`, `git commit`, or `git push`. Provide two separate commands for the user to copy.
+
+Before the commands, follow `## Repository Safety`. The scope is only the files of this change. If a staged path is outside that scope, or an unmerged path is present, tell the user and stop.
 
 The message is a single line and there is no blank line before `EOF`. Start with `Add` if the file is new, or `Update` if it already existed. Put the path in single quotes. Then write `with`, the change name in Title Case, and a final period. Capitalize every change verb, including when it is not the first word: `Add`, `Update`, `Fix`, `Remove`, `Delete`, `Modify`. If the final conjunction of the text is `, and`, write it as `&`.
 
