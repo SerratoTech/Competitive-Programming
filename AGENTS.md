@@ -32,7 +32,20 @@ Al añadir o renombrar una versión:
 - `_OPTIMAL_` marca una sola versión, y solo si su código implementa esa solución. Solo se asigna cuando hay más de una (`v1`, `v2`, `v3-2`, …). Va después de la versión y antes de los tags: `-v3_OPTIMAL_UNION_FIND`, `-v3-2_OPTIMAL_DFS`.
 - Con una sola versión y sin algoritmo definido, el archivo se queda en `-v1.py`. No lleva `_OPTIMAL_`.
 
-Al agregar o modificar una implementación, actualiza su fila en `LeetCode/README.md`. Una fila por archivo, ordenada por ID y después por versión. Si un dato no existe, la celda queda en `-`. El `LeetCode Solution Link` del prompt, cuando es válido, va en la columna `LeetCode Solution`. Si la respuesta es No, esa celda queda en `-`.
+Antes de actualizar `LeetCode/README.md`, revisa `git diff --cached --name-only`. Solo considera las implementaciones que ya están con `git add`: son las que se van a comitear y subir a GitHub. No agregues una fila para un archivo sin `git add`, ni dejes en el índice una solución que no esté comiteada y pusheada. No ejecutes `git add`.
+
+Al agregar o modificar una implementación que ya esté en ese listado, actualiza su fila en `LeetCode/README.md`. Una fila por archivo. Inserta la fila en `## 📚 Solutions Index` y, si el enfoque es nuevo, su lugar en `## 🧠 Topics` según `### Orden`. Agrega la misma fila a `## 🔢 Solutions by ID`, ordenada solo por ID y después por versión. Si un dato no existe, la celda queda en `-`. El `LeetCode Solution Link` del prompt, cuando es válido, va en la columna `LeetCode Solution`. Si la respuesta es No, esa celda queda en `-`.
+
+### Orden
+
+Fuente de verdad del orden de `LeetCode/README.md`. Las tablas de `## 📚 Solutions Index` y la lista de `## 🧠 Topics` siguen los puntos 1 a 5. `## 🔢 Solutions by ID` es la excepción del punto 6.
+
+1. **Grupo:** técnica, estructura de datos, algoritmo y después heurística. En el README los títulos son Techniques, Data Structures, Algorithms y Heuristics.
+2. **Tópico:** dentro del grupo, del que aprende un principiante al de un experto: Math, Strings, Arrays, Matrices, Linked Lists, Sorting, Trees, Graphs, Geometry, Discrete Maths. Es el tema principal del problema, el mismo en todas sus versiones, y va en la columna `Topic`. Un tópico nuevo se inserta en esta lista donde correspondería aprenderlo. No inventes un tópico que el problema no tenga.
+3. **Enfoque:** dentro del tópico, del más inicial para un principiante al más difícil. Un enfoque nuevo se inserta en ese lugar, en la tabla y en `## 🧠 Topics`. No lo dejes al final si pertenece antes. No inventes enfoques que el índice no tenga. El mismo enfoque puede repetirse en un tópico posterior.
+4. **Dificultad:** dentro de un enfoque, Easy, después Medium y después Hard.
+5. **Desempate:** mismo tópico, enfoque y dificultad, por ID y después por versión. Una fila sin número de versión va primero. `v2` va antes de `v2-2`. **optimal** no cambia este orden. Si el ID y la versión también empatan, conserva el orden relativo actual.
+6. **Índice por ID:** `## 🔢 Solutions by ID` es una sola tabla, en su propia sección. Tiene las mismas implementaciones y no lleva la columna `Topic`. Su único orden es ID y después versión. No la reagrupes por grupo, tópico ni enfoque.
 
 ### Commit
 
@@ -47,7 +60,8 @@ Nunca ejecutes `git add` ni `git commit`. Ni siquiera cuando el validador ya pas
 5. Si el usuario dice que el formato actual está bien, el validador pasa con los nombres actuales.
 6. Si acepta el cambio, renombra primero. El validador pasa con los nombres nuevos.
 7. Con el validador superado, si el usuario aún no dio un LeetCode Solution Link, pregunta exactamente: "¿Ya publicaste la solución en LeetCode? Proporciona el LeetCode Solution Link o responde No para continuar sin él." Detente y espera la respuesta. No entregues los comandos en ese turno.
-8. Si da un enlace, valida que corresponda a este problema y a la solución actual. Si no corresponde, dilo y espera. Si responde No, sigue sin enlace. Actualiza la fila de esa implementación en `LeetCode/README.md` y solo entonces entrega los dos comandos para copiar y pegar. No los ejecutes.
+8. Si da un enlace, valida que corresponda a este problema y a la solución actual. Si no corresponde, dilo y espera. Si responde No, sigue sin enlace. Revisa `git diff --cached --name-only`. Si la implementación no está agregada, no actualices `LeetCode/README.md` y dile que primero haga `git add` de esos archivos. Si ya está agregada, actualiza su fila e insértala según `### Orden`.
+9. Lee `### Orden` en este archivo. Verifica que las tablas de `## 📚 Solutions Index` y la lista de `## 🧠 Topics` siguen los puntos 1 a 5, y que `## 🔢 Solutions by ID` sigue el punto 6. Si una fila o un enfoque está fuera de lugar, muévelo a la posición que indica. Si no puedes ubicarlo, detente. Con el orden cumplido, entrega los dos comandos para copiar y pegar. No los ejecutes.
 
 Un problema por commit: su carpeta y `LeetCode/README.md`. Sin enlace, el mensaje es una sola línea y no hay línea en blanco antes de `EOF`. Con un enlace válido, deja una línea en blanco y agrega `LeetCode Solution Link:`. No dejes otra línea en blanco antes de `EOF`.
 
