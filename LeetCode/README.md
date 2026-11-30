@@ -25,7 +25,7 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 | Easy | 19 |
 | Medium | 16 |
 | Hard | 1 |
-| Published LeetCode Solutions | 0 |
+| Published LeetCode Solutions | 2 |
 | Published Instagram Posts | 0 |
 
 ---
@@ -88,7 +88,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | - | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | - |
 
 ### Algorithms
 
@@ -107,7 +107,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Greedy hash map | v3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v3-OPTIMAL.py) | - | - |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Trees | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | Medium | Trees | Reverse inorder | - | C++ | `O(n)` | `O(h)` | [code](binary-search-tree-to-greater-sum-tree.cpp) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | - | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/6931634/solution-bfs-bread-first-search-approach-tufb/) | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | DFS | - | C++ | `O(2^n * n)` | `O(n)` | [code](all-paths-from-source-to-target.cpp) | - | - |
@@ -210,10 +210,10 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 1669 | [Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Splice | - | C++ | `O(n + m)` | `O(1)` | [code](merge-in-between-linked-lists.cpp) | - | - |
 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Two pointers | - | C++ | `O(n)` | `O(1)` | [code](swapping-nodes-in-a-linked-list.cpp) | - | - |
 | 1828 | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Brute force | - | C++ | `O(q * p)` | `O(1)` | [code](queries-on-number-of-points-inside-a-circle.cpp) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | - | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/6931634/solution-bfs-bread-first-search-approach-tufb/) | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | - | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | - |
 ---
 
 ## ⭐ Support
