@@ -26,7 +26,7 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 | Medium | 16 |
 | Hard | 1 |
 | Published LeetCode Solutions | 2 |
-| Published Instagram Posts | 0 |
+| Published Instagram Posts | 4 |
 
 ---
 
@@ -78,7 +78,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings | Stack | - | Python3 | `O(n)` | `O(n)` | [code](20-valid-parentheses/20-valid-parentheses.py) | - | - |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings | Stack | - | Python3 | `O(n)` | `O(n)` | [code](20-valid-parentheses/20-valid-parentheses.py) | - | [post](https://www.instagram.com/p/DLuUbhSAso6/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Strings | Stack | - | C# | `O(n)` | `O(n)` | [code](20-valid-parentheses/ValidParentheses/Solution.cs) | - | - |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Hash map | - | C++ | `O(n)` | `O(n)` | [code](two-sum.cpp) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Arrays | Hash map | - | Python3 | `O(n)` | `O(n)` | [code](169-majority-element/169-majority-element.py) | - | - |
@@ -88,15 +88,15 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
 
 ### Algorithms
 
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
-| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | - |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Backtracking | v2 | Python3 | `O(4^n / sqrt(n))` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v2.py) | - | - |
-| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | - |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLuHjLqAYqQ/) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | v2 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL-v2.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v1.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
@@ -155,20 +155,20 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Pair scan and map lookup | - | C# | `O(n)` | `O(1)` | [code](13-roman-to-integer/RomanToIntProject/Solution.cs) | - | - |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Recursion | - | C++ | `O(n)` | `O(n)` | [code](remove-nth-node-from-end-of-list.cpp) | - | - |
-| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | - | Python3 | `O(n)` | `O(n)` | [code](20-valid-parentheses/20-valid-parentheses.py) | - | - |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | - | Python3 | `O(n)` | `O(n)` | [code](20-valid-parentheses/20-valid-parentheses.py) | - | [post](https://www.instagram.com/p/DLuUbhSAso6/) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack | - | C# | `O(n)` | `O(n)` | [code](20-valid-parentheses/ValidParentheses/Solution.cs) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Brute-force recursion | v1 | Python3 | `O(4^n * n)` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v1.py) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Backtracking | v2 | Python3 | `O(4^n / sqrt(n))` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v2.py) | - | - |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) | - | - |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](27-remove-element/remove-element.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Brute force | - | Python3 | `O(n * m)` | `O(1)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-BRUTEFORCE.py) | - | - |
-| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | - |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLuHjLqAYqQ/) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | KMP | v2 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL-v2.py) | - | - |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Lower bound | - | Python3 | `O(log n)` | `O(1)` | [code](35-search-insert-position/35-search-insert-position.py) | - | - |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | In-place rotation | - | Python3 | `O(n^2)` | `O(1)` | [code](48-rotate-image/48-rotate-image.py) | - | - |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Layer traversal | - | Python3 | `O(m * n)` | `O(1)` | [code](54-spiral-matrix/54-spiral-matrix.py) | - | - |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Layer fill | - | Python3 | `O(n^2)` | `O(1)` | [code](59-spiral-matrix-ii/59-spiral-matrix-ii.py) | - | - |
-| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | - |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Newton's method | v2 | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-v2.py) | - | - |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.cpp) | - | - |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list.cpp) | - | - |
@@ -213,7 +213,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/6931634/solution-bfs-bread-first-search-approach-tufb/) | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
-| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | - |
+| 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
 ---
 
 ## ⭐ Support
