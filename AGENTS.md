@@ -28,12 +28,27 @@ Accept the open file, the ID, the title, or the URL. Given a URL or an ID, look 
 
 ### Problem Creation
 
-`Crea la carpeta y archivo inicial para el problema de LeetCode: {link, ID o título}`
+Creation is requested when the user gives a LeetCode link, ID, or title and means to start work on that problem (Spanish or English). Treat these the same as an explicit scaffold request:
+
+- `Crea la carpeta y archivo inicial para el problema de LeetCode: {link, ID o título}`
+- `Voy a empezar a resolver: {link, ID o título}` (and close variants: *voy a resolver*, *empezaré*, *empezar a resolver*, and the same intent with URL only)
+- `Create the folder and initial file for LeetCode problem: {link, ID, or title}`
+- `I'm going to start solving: {link, ID, or title}` (and close variants: *going to solve*, *starting on*, *I'll solve*, and the same intent with URL only)
+
+Follow `### Problem Identification` to resolve the official title and ID. Then create only the scaffold below. Do not update `LeetCode/README.md` and do not run the commit workflow unless the user asks.
+
+**Agent reply after creation:** state the problem ID, official title, folder path, and initial file path (and the language or extension used). Stop there. Do not give solution ideas, approaches, algorithms, hints, complexity, difficulty commentary, tag lists, or links beyond the problem URL the user already gave. Answer those only if the user asks later.
+
+**Scaffold rules**
 
 - Folder: `LeetCode/{id}-{slug}/`
-- Initial file: `{id}-{slug}-v1.py`
 - Build the slug from the official title: lowercase, words joined by `-`. The separator between the ID and the slug is `-`.
-- Use Python 3. The stub contains `class Solution`, the problem method, and a minimal `main`.
+- Initial version is always `v1` in the filename (`### File Naming` applies when adding more versions).
+- **Language:** Python 3 and `{id}-{slug}-v1.py` by default. If the user names another language, use the matching extension on the same pattern (for example `{id}-{slug}-v1.cpp`, `{id}-{slug}-v1.java`) and a LeetCode-style stub for that language (`Solution` or the judge’s equivalent, the problem method signature, and a minimal entry point when the repo pattern uses one).
+- **Stub body:** method signature from the problem; empty or `pass` implementation. No solution logic. For Python 3: `class Solution`, the problem method, and a minimal `main`.
+- **If the directory already exists:** create `v1` only when that file is missing. Do not overwrite an existing implementation file.
+
+**Out of scope for creation:** implementing the problem, renaming versions, `_OPTIMAL_`, suffix tags, or commit commands (`### Commit Workflow`).
 
 ### File Naming
 
@@ -172,8 +187,9 @@ flowchart TD
   end
 
   subgraph cre [Problem Creation]
-    D0{"Creation requested?"}
+    D0{"Start or scaffold requested?"}
     A2[Create folder and v1 stub]
+    A2r[Reply paths and language only]
   end
 
   subgraph solve [Problem Solving]
@@ -244,7 +260,7 @@ flowchart TD
 
   U0([User request]) --> A1
   A1 --> D0
-  D0 -->|Yes| A2 --> U1
+  D0 -->|Yes| A2 --> A2r --> U1
   D0 -->|No| U1
   U1 --> U2 --> A3
   A3 --> D1
@@ -285,7 +301,7 @@ flowchart TD
   classDef stopn fill:#f6d6d6,stroke:#8d3b3b,color:#1c1c1c
   classDef done fill:#e7e7e7,stroke:#666666,color:#1c1c1c
 
-  class A1,A2,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agent
+  class A1,A2,A2r,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agent
   class U0,U1,U2,U3,U4,U5,U6 user
   class D0,D1,D2,D3,D4,D5,D6,D8 decision
   class S1,S2,S3,S4,S5,S6 stopn
