@@ -37,15 +37,16 @@ Creation is requested when the user gives a LeetCode link, ID, or title and mean
 
 Follow `### Problem Identification` to resolve the official title and ID. Then create only the scaffold below. Do not update `LeetCode/README.md` and do not run the commit workflow unless the user asks.
 
-**Agent reply after creation:** state the problem ID, official title, folder path, and initial file path (and the language or extension used). Stop there. Do not give solution ideas, approaches, algorithms, hints, complexity, difficulty commentary, tag lists, or links beyond the problem URL the user already gave. Answer those only if the user asks later.
+**Agent reply after creation:** state the problem ID, official title, folder path, and initial file path (and the language or extension used). State whether the file contains the official LeetCode snippet or is empty. Stop there. Do not give solution ideas, approaches, algorithms, hints, complexity, difficulty commentary, tag lists, or links beyond the problem URL the user already gave. Answer those only if the user asks later.
 
 **Scaffold rules**
 
 - Folder: `LeetCode/{id}-{slug}/`
 - Build the slug from the official title: lowercase, words joined by `-`. The separator between the ID and the slug is `-`.
 - Initial version is always `v1` in the filename (`### File Naming` applies when adding more versions).
-- **Language:** Python 3 and `{id}-{slug}-v1.py` by default. If the user names another language, use the matching extension on the same pattern (for example `{id}-{slug}-v1.cpp`, `{id}-{slug}-v1.java`) and a LeetCode-style stub for that language (`Solution` or the judge’s equivalent, the problem method signature, and a minimal entry point when the repo pattern uses one).
-- **Stub body:** method signature from the problem; empty or `pass` implementation. No solution logic. For Python 3: `class Solution`, the problem method, and a minimal `main`.
+- **Language:** Python 3 and `{id}-{slug}-v1.py` by default. If the user names another language, use the matching extension on the same pattern (for example `{id}-{slug}-v1.cpp`, `{id}-{slug}-v1.java`).
+- **Starter code:** Copy the official LeetCode editor snippet for that language. Take it from the problem page or from that problem's `codeSnippets` (`python3` by default). Write that text unchanged. Do not infer a signature, add `pass`, add `main`, uncomment the judge's types, or otherwise rewrite the snippet.
+- **If the official snippet cannot be retrieved:** leave the file empty. Do not invent a stub.
 - **If the directory already exists:** create `v1` only when that file is missing. Do not overwrite an existing implementation file.
 
 **Out of scope for creation:** implementing the problem, renaming versions, `_OPTIMAL_`, suffix tags, or commit commands (`### Commit Workflow`).
@@ -188,7 +189,10 @@ flowchart TD
 
   subgraph cre [Problem Creation]
     D0{"Start or scaffold requested?"}
-    A2[Create folder and v1 stub]
+    A2[Create the folder and fetch the official snippet]
+    D0b{"Official snippet retrieved?"}
+    A2w[Write that snippet unchanged into v1]
+    A2e[Leave v1 empty]
     A2r[Reply paths and language only]
   end
 
@@ -260,7 +264,10 @@ flowchart TD
 
   U0([User request]) --> A1
   A1 --> D0
-  D0 -->|Yes| A2 --> A2r --> U1
+  D0 -->|Yes| A2 --> D0b
+  D0b -->|Yes| A2w --> A2r
+  D0b -->|No| A2e --> A2r
+  A2r --> U1
   D0 -->|No| U1
   U1 --> U2 --> A3
   A3 --> D1
@@ -301,9 +308,9 @@ flowchart TD
   classDef stopn fill:#f6d6d6,stroke:#8d3b3b,color:#1c1c1c
   classDef done fill:#e7e7e7,stroke:#666666,color:#1c1c1c
 
-  class A1,A2,A2r,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agent
+  class A1,A2,A2w,A2e,A2r,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agent
   class U0,U1,U2,U3,U4,U5,U6 user
-  class D0,D1,D2,D3,D4,D5,D6,D8 decision
+  class D0,D0b,D1,D2,D3,D4,D5,D6,D8 decision
   class S1,S2,S3,S4,S5,S6 stopn
   class Done done
 ```
