@@ -19,13 +19,13 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 36 |
-| Implementations | 66 |
+| Problems Solved | 37 |
+| Implementations | 69 |
 | Programming Languages | 3 |
-| Easy | 19 |
+| Easy | 20 |
 | Medium | 16 |
 | Hard | 1 |
-| Published LeetCode Solutions | 2 |
+| Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 4 |
 
 ---
@@ -105,6 +105,9 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Sort and hash map | v1 | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v1.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Greedy hash map | v2 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v2-INTERVIEW-OPTIMAL.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Greedy hash map | v3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v3-OPTIMAL.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v1_DFS.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | DFS | v2 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v2_DFS.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | BFS | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v3_OPTIMAL_BFS.py) | [solution](https://leetcode.com/problems/maximum-depth-of-binary-tree/solutions/8629874/optimal-solution-bfs-breadth-first-searc-ofmk/) | - |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Trees | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | Medium | Trees | Reverse inorder | - | C++ | `O(n)` | `O(h)` | [code](binary-search-tree-to-greater-sum-tree.cpp) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/6931634/solution-bfs-bread-first-search-approach-tufb/) | - |
@@ -174,6 +177,9 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list.cpp) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two-pointer merge | **optimal** | Python3 | `O(m + n)` | `O(m + n)` | [code](88-merge-sorted-array/88-merge-sorted-array-OPTIMAL.py) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two pointers and rotate | v2 | Python3 | `O(m + n)` | `O(1)` | [code](88-merge-sorted-array/88-merge-sorted-array-v2.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v1_DFS.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v2 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v2_DFS.py) | - | - |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | BFS | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v3_OPTIMAL_BFS.py) | [solution](https://leetcode.com/problems/maximum-depth-of-binary-tree/solutions/8629874/optimal-solution-bfs-breadth-first-searc-ofmk/) | - |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v1-BRUTE-FORCE.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
