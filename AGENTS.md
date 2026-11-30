@@ -321,11 +321,15 @@ Applies to repository changes that are not a problem solution: `AGENTS.md`, `REA
 
 Before the commands, follow `## Repository Safety`. The scope is only the files of this change. If a staged path is outside that scope, or an unmerged path is present, tell the user and stop.
 
-The message is a single line and there is no blank line before `EOF`. Start with `Add` if the file is new, or `Update` if it already existed. Put the path in single quotes. Then write `with`, the change name in Title Case, and a final period. Capitalize every change verb, including when it is not the first word: `Add`, `Update`, `Fix`, `Remove`, `Delete`, `Modify`. If the final conjunction of the text is `, and`, write it as `&`.
+The message has a subject and a body. Leave one blank line between them. Do not leave another blank line before `EOF`.
 
-`Add 'AGENTS.md' with Repo Context and LeetCode Workflow.`
+The subject starts with `Add` when the file is new, or `Update` when it already exists. Put the path in single quotes, then `:`, then an imperative sentence that names the change. Do not put a verb after `with`.
 
-`Update 'AGENTS.md' with Optimal Check and Fix LeetCode #1971 file v3 suffix from 3b04903.`
+Capitalize a relevant action, above all the opening one, such as `Update` or `Require`. Capitalize a key technical concept that names the topic of the change, such as `Starter Code`. Use that capitalization in the subject or in the body when it helps a person read the message. Do not capitalize every word or every action.
+
+The body says what that change does and why, in prose. The sentence's subject is the workflow or section being changed.
+
+`Update 'AGENTS.md': Require the official LeetCode Starter Code`
 
 If the change fixes a file already recorded in a commit, cite that commit hash so GitHub autolinks it. Include only the files from this change in `git add`.
 
@@ -335,7 +339,9 @@ git add AGENTS.md
 
 ```bash
 git commit -S -m "$(cat <<'EOF'
-Update 'AGENTS.md' with Repo Config Commit Format.
+Update 'AGENTS.md': Require the official LeetCode Starter Code
+
+The creation flow copies the editor snippet unchanged so the initial file matches the judge, and leaves the file empty when that snippet cannot be retrieved.
 EOF
 )"
 ```
