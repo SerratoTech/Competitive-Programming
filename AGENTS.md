@@ -325,9 +325,11 @@ The message has a subject and a body. Leave one blank line between them. Do not 
 
 The subject starts with `Add` when the file is new, or `Update` when it already exists. Put the path in single quotes, then `:`, then an imperative sentence that names the change. Do not put a verb after `with`.
 
-Capitalize a relevant action, above all the opening one, such as `Update` or `Require`. Capitalize a key technical concept that names the topic of the change, such as `Starter Code`. Use that capitalization in the subject or in the body when it helps a person read the message. Do not capitalize every word or every action.
+Capitalize a relevant action, above all the opening one, such as `Update` or `Require`. Capitalize a key technical concept that names the topic of the change, such as `Starter Code` or `Configuration Commit Message`. Use that capitalization in the subject or in the body when it helps a person read the message. Do not capitalize every word or every action.
 
-The body says what that change does and why, in prose. The sentence's subject is the workflow or section being changed.
+Name the whole change in the subject. Do not name only one rule inside that change. `Define the Configuration Commit Message format` names the change. `Require a subject and a body` names only a piece of the format.
+
+The body tells a person what changed and why. The subject identifies the file and the change. The body explains the action and the reason. Its sentence's subject is the workflow or section being changed. A list of every detail does not replace that explanation.
 
 `Update 'AGENTS.md': Require the official LeetCode Starter Code`
 
