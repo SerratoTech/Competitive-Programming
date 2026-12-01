@@ -132,13 +132,19 @@ Do not run `git add`, `git commit`, or `git push`. Follow this order. Do not pro
 9. Run `## Repository Safety` again for the same scope.
 10. Follow `### Index Notice`.
 11. Provide the two commands to copy. Do not run them.
-12. When the user confirms that this commit is pushed, verify that its hash is on the remote that tracks the current branch. Give the GitHub commit URL: `https://github.com/{owner}/{repo}/commit/{full_hash}`. Take the owner and repository from `origin`. Use the hash of this problem's commit. Do not invent it. If that commit is not on the remote, say so and stop. Do not run `git push`.
+12. When the user confirms that this commit is pushed, verify that its hash is on the remote that tracks the current branch. Use the full hash of this problem's commit. Do not invent it. If that commit is not on the remote, say so and stop. Do not run `git push`. Then give two links, each on its own line, with these labels:
+
+**GitHub Commit Link:** `https://github.com/{owner}/{repo}/commit/{full_hash}`
+
+**GitHub OPTIMAL Source Code Link (IG Post Friendly):** `https://github.com/{owner}/{repo}/blob/{full_hash}/{file_path}`
+
+Take the owner and repository from `origin`. `{file_path}` is the path, inside that commit, of the implementation whose filename contains `_OPTIMAL_`. Confirm that path with the commit. Do not assume it and do not invent it. The source link uses that exact path and the full hash, and it has no fragment (`#diff-`, `#L`, or any other anchor). If no file in this problem's commit contains `_OPTIMAL_`, ask which implementation to use and stop. When the user names one, confirm that path exists in that commit, then give both links. If it does not exist, say so and stop.
 
 Stop when a required rename is not yet accepted, the solution URL does not match, `## Repository Safety` stops the workflow, or a row cannot be placed. Do not provide the commands.
 
 Resume when the user answers the prompt that stopped the workflow. Continue at the next step. Do not ask a prompt the user has already answered.
 
-Finish the command phase when step 11 has shown the two commands. Do not ask in that turn whether the commit was pushed. When the user confirms the push, continue at step 12. Finish when step 12 has shown the GitHub commit URL.
+Finish the command phase when step 11 has shown the two commands. Do not ask in that turn whether the commit was pushed. When the user confirms the push, continue at step 12. Finish when step 12 has shown both GitHub links.
 
 Commit one problem at a time: its directory and `LeetCode/README.md`. Without a URL, the message is a single line and there is no blank line before `EOF`. With a valid URL, leave one blank line and add `LeetCode Solution Link:`. Do not leave another blank line before `EOF`.
 
@@ -263,9 +269,15 @@ flowchart TD
     U6[User pushes to GitHub]
   end
 
-  subgraph pub [GitHub Commit Link]
+  subgraph pub [Published GitHub Links]
     U7[User confirms the push]
-    A15[Give the GitHub commit URL]
+    D9{"_OPTIMAL_ file in the commit?"}
+    A15[Give both GitHub links]
+    A16[Ask which file to use and stop]
+    S7[Stop: file confirmation pending]
+    U8{"User names the file"}
+    D10{"Named file exists in the commit?"}
+    S8[Stop: path is not in the commit]
   end
 
   U0([User request]) --> A1
@@ -306,7 +318,13 @@ flowchart TD
   S6 -.->|Resume at next step| A13
   D8 -->|Yes| A13
   A13 --> A14 --> U4
-  U4 --> U5 --> U6 --> U7 --> A15 --> Done([Published])
+  U4 --> U5 --> U6 --> U7 --> D9
+  D9 -->|Yes| A15 --> Done([Published])
+  D9 -->|No| A16 --> S7
+  S7 -.->|Answer resumes| U8
+  U8 --> D10
+  D10 -->|Yes| A15
+  D10 -->|No| S8
 
   classDef agent fill:#d9e2ec,stroke:#52606d,color:#1c1c1c
   classDef user fill:#d8efe4,stroke:#2f6f4e,color:#1c1c1c
@@ -314,10 +332,10 @@ flowchart TD
   classDef stopn fill:#f6d6d6,stroke:#8d3b3b,color:#1c1c1c
   classDef done fill:#e7e7e7,stroke:#666666,color:#1c1c1c
 
-  class A1,A2,A2w,A2e,A2r,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15 agent
-  class U0,U1,U2,U3,U4,U5,U6,U7 user
-  class D0,D0b,D1,D2,D3,D4,D5,D6,D8 decision
-  class S1,S2,S3,S4,S5,S6 stopn
+  class A1,A2,A2w,A2e,A2r,A3,A4,A4b,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15,A16 agent
+  class U0,U1,U2,U3,U4,U5,U6,U7,U8 user
+  class D0,D0b,D1,D2,D3,D4,D5,D6,D8,D9,D10 decision
+  class S1,S2,S3,S4,S5,S6,S7,S8 stopn
   class Done done
 ```
 
