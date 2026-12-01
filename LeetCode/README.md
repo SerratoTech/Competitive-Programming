@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 37 |
-| Implementations | 69 |
+| Problems Solved | 38 |
+| Implementations | 71 |
 | Programming Languages | 3 |
 | Easy | 20 |
-| Medium | 16 |
+| Medium | 17 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -43,6 +43,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | Digit reversal | - | C# | `O(log x)` | `O(1)` | [code](palindrome-number/palindrome-number.cs) | - | - |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Math | Pair scan | - | C# | `O(n)` | `O(1)` | [code](13-roman-to-integer/13-roman-to-integer.cs) | - | - |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Math | Pair scan and map lookup | - | C# | `O(n)` | `O(1)` | [code](13-roman-to-integer/RomanToIntProject/Solution.cs) | - | - |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math | Combinatorics | v2 **optimal** | Python3 | `O(min(m, n))` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | Brute force | - | Python3 | `O(n * m)` | `O(1)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-BRUTEFORCE.py) | - | - |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Brute-force recursion | v1 | Python3 | `O(4^n * n)` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v1.py) | - | - |
@@ -97,6 +98,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Backtracking | v2 | Python3 | `O(4^n / sqrt(n))` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v2.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLuHjLqAYqQ/) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | v2 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL-v2.py) | - | - |
@@ -131,7 +133,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, one pass, digit reversal, vertical scan, pair scan, pair scan and map lookup, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
+Brute force, simulation, one pass, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -139,7 +141,7 @@ Stack, hash map, hash set, union-find.
 
 ### Algorithms
 
-Sort, binary search, lower bound, BFS, DFS, reverse inorder, sort and hash map, greedy hash map, backtracking, KMP.
+Sort, binary search, dynamic programming, lower bound, BFS, DFS, reverse inorder, sort and hash map, greedy hash map, backtracking, KMP.
 
 ### Heuristics
 
@@ -173,6 +175,8 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | In-place rotation | - | Python3 | `O(n^2)` | `O(1)` | [code](48-rotate-image/48-rotate-image.py) | - | - |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Layer traversal | - | Python3 | `O(m * n)` | `O(1)` | [code](54-spiral-matrix/54-spiral-matrix.py) | - | - |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Layer fill | - | Python3 | `O(n^2)` | `O(1)` | [code](59-spiral-matrix-ii/59-spiral-matrix-ii.py) | - | - |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Combinatorics | v2 **optimal** | Python3 | `O(min(m, n))` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Newton's method | v2 | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-v2.py) | - | - |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.cpp) | - | - |
