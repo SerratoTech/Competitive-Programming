@@ -152,7 +152,7 @@ Commit one problem at a time: its directory and `LeetCode/README.md`. Without a 
 
 - List versions from the files, in numeric order (`v1`, `v2`, `v3-2`). `_OPTIMAL_` does not change that order.
 - When several versions exist, `OPTIMAL SOLUTION` names the version whose filename contains `_OPTIMAL_`. When only one version exists, list that version and omit `OPTIMAL SOLUTION`.
-- Tags are the LeetCode topics of the algorithms in the solution, in PascalCase, with no spaces.
+- Tags are the LeetCode topics reflected in the solution: algorithms and techniques used in the implementations, and data structures or subjects the code actually works with (for example traversing a binary tree → `[#BinaryTree]`). Use the problem's official LeetCode tags as an initial reference, then keep only those that match what the committed versions do; add any topic the code exercises. When the user names an extra tag, include it. In PascalCase, with no spaces.
 
 ```bash
 git add LeetCode/{id}-{slug} LeetCode/README.md
