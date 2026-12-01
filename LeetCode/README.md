@@ -9,6 +9,8 @@ A collection of LeetCode solutions focused on Data Structures and Algorithms (DS
 
 **GitHub:** [@SerratoTech](https://github.com/SerratoTech)
 
+**LeetCode:** [@SerratoTech](https://leetcode.com/u/SerratoTech/)
+
 **IG:** [@serrato.tech](https://www.instagram.com/serrato.tech/)
 
 ---
