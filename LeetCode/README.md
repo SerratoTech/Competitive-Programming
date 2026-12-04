@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 38 |
-| Implementations | 71 |
+| Problems Solved | 39 |
+| Implementations | 75 |
 | Programming Languages | 3 |
-| Easy | 20 |
+| Easy | 21 |
 | Medium | 17 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -48,6 +48,9 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Brute-force recursion | v1 | Python3 | `O(4^n * n)` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v1.py) | - | - |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Arrays | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](27-remove-element/remove-element.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Buy-sell state | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v2_OPTIMAL_GREEDY.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Reverse scan | v1-2 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1-2_REVERSE_SCAN.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v1 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v1-INTERVIEW-OPTIMAL.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v2 | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v2.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v4 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v4-OPTIMAL.py) | - | - |
@@ -89,6 +92,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1_HEAP.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
@@ -133,11 +137,11 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, one pass, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
+Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
 
 ### Data Structures
 
-Stack, hash map, hash set, union-find.
+Stack, hash map, hash set, heap, union-find.
 
 ### Algorithms
 
@@ -186,6 +190,10 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v1_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v2 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v2_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | BFS | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v3_OPTIMAL_BFS.py) | [solution](https://leetcode.com/problems/maximum-depth-of-binary-tree/solutions/8629874/optimal-solution-bfs-breadth-first-searc-ofmk/) | [post](https://www.instagram.com/p/DgYwLRjgWpj/) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1_HEAP.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Reverse scan | v1-2 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1-2_REVERSE_SCAN.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Buy-sell state | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v2_OPTIMAL_GREEDY.py) | - | - |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v1-BRUTE-FORCE.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
