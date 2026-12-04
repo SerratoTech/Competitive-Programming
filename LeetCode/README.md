@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 39 |
-| Implementations | 75 |
+| Problems Solved | 40 |
+| Implementations | 76 |
 | Programming Languages | 3 |
-| Easy | 21 |
+| Easy | 22 |
 | Medium | 17 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -79,6 +79,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Sorting | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Sorting | Two-pointer merge | **optimal** | Python3 | `O(m + n)` | `O(m + n)` | [code](88-merge-sorted-array/88-merge-sorted-array-OPTIMAL.py) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Sorting | Two pointers and rotate | v2 | Python3 | `O(m + n)` | `O(1)` | [code](88-merge-sorted-array/88-merge-sorted-array-v2.py) | - | - |
+| 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | Easy | Sorting | Sort and scan | v1 | Python3 | `O(n log n)` | `O(n)` | [code](252-meeting-rooms/252-meeting-rooms-v1.py) | - | - |
 | 1828 | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Geometry | Brute force | - | C++ | `O(q * p)` | `O(1)` | [code](queries-on-number-of-points-inside-a-circle.cpp) | - | - |
 ### Data Structures
 
@@ -137,7 +138,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
+Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -205,6 +206,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash map | v3 | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v3.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
+| 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | Easy | Sort and scan | v1 | Python3 | `O(n log n)` | `O(n)` | [code](252-meeting-rooms/252-meeting-rooms-v1.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Simulation | v1 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v1-INTERVIEW-OPTIMAL.py) | - | - |
