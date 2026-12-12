@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 42 |
-| Implementations | 80 |
+| Problems Solved | 43 |
+| Implementations | 82 |
 | Programming Languages | 3 |
-| Easy | 23 |
+| Easy | 24 |
 | Medium | 18 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -95,6 +95,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1_HEAP.py) | - | - |
+| 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | Arrays | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck-v1_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Sorting | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Sorting | Heap | v1-2 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1-2_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Sorting | Heap | v1-3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1-3_OPTIMAL_HEAP.py) | - | - |
@@ -113,6 +114,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | v2 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL-v2.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v1.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
+| 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | Arrays | Sort | v2 **optimal** | Python3 | `O(n log n)` | `O(1)` | [code](1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck-v2_OPTIMAL_SORT.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v1-BRUTE-FORCE.py) | - | - |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Arrays | Lower bound | - | Python3 | `O(log n)` | `O(1)` | [code](35-search-insert-position/35-search-insert-position.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Sort and hash map | v1 | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v1.py) | - | - |
@@ -237,6 +239,8 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Greedy hash map | v3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v3-OPTIMAL.py) | - | - |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | Medium | Reverse inorder | - | C++ | `O(n)` | `O(h)` | [code](binary-search-tree-to-greater-sum-tree.cpp) | - | - |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Hash map | v1 | Python3 | `O(1)` | `O(1)` | [code](1603-design-parking-system/1603-design-parking-system-v1.py) | - | - |
+| 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck-v1_HEAP.py) | - | - |
+| 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | Sort | v2 **optimal** | Python3 | `O(n log n)` | `O(1)` | [code](1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck-v2_OPTIMAL_SORT.py) | - | - |
 | 1669 | [Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Splice | - | C++ | `O(n + m)` | `O(1)` | [code](merge-in-between-linked-lists.cpp) | - | - |
 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Two pointers | - | C++ | `O(n)` | `O(1)` | [code](swapping-nodes-in-a-linked-list.cpp) | - | - |
 | 1828 | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Brute force | - | C++ | `O(q * p)` | `O(1)` | [code](queries-on-number-of-points-inside-a-circle.cpp) | - | - |
