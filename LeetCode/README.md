@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 43 |
-| Implementations | 82 |
+| Problems Solved | 44 |
+| Implementations | 83 |
 | Programming Languages | 3 |
-| Easy | 24 |
+| Easy | 25 |
 | Medium | 18 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -94,6 +94,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
+| 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Arrays | Hash set | v1 | Python3 | `O(n)` | `O(n)` | [code](2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts-v1.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1_HEAP.py) | - | - |
 | 1710 | [Maximum Units on a Truck](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | Arrays | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck-v1_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Sorting | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1_HEAP.py) | - | - |
@@ -248,6 +249,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
+| 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Hash set | v1 | Python3 | `O(n)` | `O(n)` | [code](2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts-v1.py) | - | - |
 ---
 
 ## ⭐ Support
