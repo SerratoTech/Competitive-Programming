@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 44 |
-| Implementations | 83 |
+| Problems Solved | 45 |
+| Implementations | 85 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 18 |
+| Medium | 19 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -91,6 +91,8 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Arrays | Hash map | - | Python3 | `O(n)` | `O(n)` | [code](169-majority-element/169-majority-element.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash map | v3 | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v3.py) | - | - |
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Arrays | Hash map | v1 | Python3 | `O(1)` | `O(1)` | [code](1603-design-parking-system/1603-design-parking-system-v1.py) | - | - |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Strings | Hash map | v1 | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v1_SORT.py) | - | - |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Strings | Hash map | v2 **optimal** | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v2_OPTIMAL_SORT.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
@@ -185,6 +187,8 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | KMP | v2 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL-v2.py) | - | - |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Lower bound | - | Python3 | `O(log n)` | `O(1)` | [code](35-search-insert-position/35-search-insert-position.py) | - | - |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | In-place rotation | - | Python3 | `O(n^2)` | `O(1)` | [code](48-rotate-image/48-rotate-image.py) | - | - |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | v1 | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v1_SORT.py) | - | - |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | v2 **optimal** | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v2_OPTIMAL_SORT.py) | - | - |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Layer traversal | - | Python3 | `O(m * n)` | `O(1)` | [code](54-spiral-matrix/54-spiral-matrix.py) | - | - |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Layer fill | - | Python3 | `O(n^2)` | `O(1)` | [code](59-spiral-matrix-ii/59-spiral-matrix-ii.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
