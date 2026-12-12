@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 41 |
-| Implementations | 79 |
+| Problems Solved | 42 |
+| Implementations | 80 |
 | Programming Languages | 3 |
-| Easy | 22 |
+| Easy | 23 |
 | Medium | 18 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -90,6 +90,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays | Hash map | - | C++ | `O(n)` | `O(n)` | [code](two-sum.cpp) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Arrays | Hash map | - | Python3 | `O(n)` | `O(n)` | [code](169-majority-element/169-majority-element.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash map | v3 | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v3.py) | - | - |
+| 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Arrays | Hash map | v1 | Python3 | `O(1)` | `O(1)` | [code](1603-design-parking-system/1603-design-parking-system-v1.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
@@ -235,6 +236,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Greedy hash map | v2 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v2-INTERVIEW-OPTIMAL.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Greedy hash map | v3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v3-OPTIMAL.py) | - | - |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | Medium | Reverse inorder | - | C++ | `O(n)` | `O(h)` | [code](binary-search-tree-to-greater-sum-tree.cpp) | - | - |
+| 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Hash map | v1 | Python3 | `O(1)` | `O(1)` | [code](1603-design-parking-system/1603-design-parking-system-v1.py) | - | - |
 | 1669 | [Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Splice | - | C++ | `O(n + m)` | `O(1)` | [code](merge-in-between-linked-lists.cpp) | - | - |
 | 1721 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | Medium | Two pointers | - | C++ | `O(n)` | `O(1)` | [code](swapping-nodes-in-a-linked-list.cpp) | - | - |
 | 1828 | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | Medium | Brute force | - | C++ | `O(q * p)` | `O(1)` | [code](queries-on-number-of-points-inside-a-circle.cpp) | - | - |
