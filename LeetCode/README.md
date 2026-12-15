@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 45 |
-| Implementations | 85 |
+| Problems Solved | 46 |
+| Implementations | 88 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 19 |
+| Medium | 20 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -75,6 +75,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked Lists | Digit sum | - | C++ | `O(n)` | `O(1)` | [code](add-two-numbers.cpp) | - | - |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked Lists | Iterative reversal | - | C++ | `O(n)` | `O(1)` | [code](reverse-linked-list.cpp) | - | - |
 | 1669 | [Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | Medium | Linked Lists | Splice | - | C++ | `O(n + m)` | `O(1)` | [code](merge-in-between-linked-lists.cpp) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked Lists | Interweave | v3 **optimal** | Python3 | `O(n)` | `O(1)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v3_OPTIMAL_INTERWEAVE.py) | - | - |
 | 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked Lists | Recursion | - | C++ | `O(n)` | `O(n)` | [code](remove-nth-node-from-end-of-list.cpp) | - | - |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Sorting | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.py) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Sorting | Two-pointer merge | **optimal** | Python3 | `O(m + n)` | `O(m + n)` | [code](88-merge-sorted-array/88-merge-sorted-array-OPTIMAL.py) | - | - |
@@ -93,6 +94,8 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 1603 | [Design Parking System](https://leetcode.com/problems/design-parking-system/) | Easy | Arrays | Hash map | v1 | Python3 | `O(1)` | `O(1)` | [code](1603-design-parking-system/1603-design-parking-system-v1.py) | - | - |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Strings | Hash map | v1 | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v1_SORT.py) | - | - |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Strings | Hash map | v2 **optimal** | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v2_OPTIMAL_SORT.py) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked Lists | Hash map | v1 | Python3 | `O(n)` | `O(n)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v1_ID_HASH_MAP.py) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Linked Lists | Hash map | v2 | Python3 | `O(n)` | `O(n)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v2_NODE_HASH_MAP.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Arrays | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
@@ -147,7 +150,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, recursion, brute-force recursion.
+Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -210,6 +213,9 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v1-BRUTE-FORCE.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash map | v1 | Python3 | `O(n)` | `O(n)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v1_ID_HASH_MAP.py) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Hash map | v2 | Python3 | `O(n)` | `O(n)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v2_NODE_HASH_MAP.py) | - | - |
+| 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Interweave | v3 **optimal** | Python3 | `O(n)` | `O(1)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v3_OPTIMAL_INTERWEAVE.py) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Hash map | - | Python3 | `O(n)` | `O(n)` | [code](169-majority-element/169-majority-element.py) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Boyer-Moore | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](169-majority-element/169-majority-element-OPTIMAL-v2.py) | - | - |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Iterative reversal | - | C++ | `O(n)` | `O(1)` | [code](reverse-linked-list.cpp) | - | - |
