@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 46 |
-| Implementations | 88 |
+| Problems Solved | 47 |
+| Implementations | 93 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 20 |
+| Medium | 21 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -108,6 +108,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Arrays | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | Union-find | v2 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v2.py) | - | - |
 
 ### Algorithms
 
@@ -132,8 +133,12 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Trees | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
 | 1038 | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | Medium | Trees | Reverse inorder | - | C++ | `O(n)` | `O(h)` | [code](binary-search-tree-to-greater-sum-tree.cpp) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | BFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v1_BFS.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/6931634/solution-bfs-bread-first-search-approach-tufb/) | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | BFS | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v1.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Graphs | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v3 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v3.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v4 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v4_OPTIMAL_CODE_DFS.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v5 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v5_OPTIMAL_EXECUTION_TIME_DFS.py) | - | - |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | DFS | - | C++ | `O(2^n * n)` | `O(n)` | [code](all-paths-from-source-to-target.cpp) | - | - |
 ### Heuristics
 
@@ -218,6 +223,11 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 138 | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | Medium | Interweave | v3 **optimal** | Python3 | `O(n)` | `O(1)` | [code](138-copy-list-with-random-pointer/138-copy-list-with-random-pointer-v3_OPTIMAL_INTERWEAVE.py) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Hash map | - | Python3 | `O(n)` | `O(n)` | [code](169-majority-element/169-majority-element.py) | - | - |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Boyer-Moore | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](169-majority-element/169-majority-element-OPTIMAL-v2.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | BFS | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v1.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Union-find | v2 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v2.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS | v3 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v3.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS | v4 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v4_OPTIMAL_CODE_DFS.py) | - | - |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS | v5 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v5_OPTIMAL_EXECUTION_TIME_DFS.py) | - | - |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Iterative reversal | - | C++ | `O(n)` | `O(1)` | [code](reverse-linked-list.cpp) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v1.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
