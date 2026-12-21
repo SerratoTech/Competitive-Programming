@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 47 |
-| Implementations | 93 |
+| Problems Solved | 48 |
+| Implementations | 96 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 21 |
+| Medium | 22 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -139,7 +139,10 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v3 | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v3.py) | - | - |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v4 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v4_OPTIMAL_CODE_DFS.py) | - | - |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graphs | DFS | v5 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v5_OPTIMAL_EXECUTION_TIME_DFS.py) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | DFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v1_DFS.py) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v2_DFS.py) | - | - |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | DFS | - | C++ | `O(2^n * n)` | `O(n)` | [code](all-paths-from-source-to-target.cpp) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | Kahn | v3 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v3_OPTIMAL_KAHN.py) | - | - |
 ### Heuristics
 
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
@@ -163,7 +166,7 @@ Stack, hash map, hash set, heap, union-find.
 
 ### Algorithms
 
-Sort, binary search, dynamic programming, lower bound, BFS, DFS, reverse inorder, sort and hash map, greedy hash map, backtracking, KMP.
+Sort, binary search, dynamic programming, lower bound, BFS, DFS, Kahn, reverse inorder, sort and hash map, greedy hash map, backtracking, KMP.
 
 ### Heuristics
 
@@ -229,6 +232,9 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS | v4 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v4_OPTIMAL_CODE_DFS.py) | - | - |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | DFS | v5 **optimal** | Python3 | `O(m * n)` | `O(m * n)` | [code](200-number-of-islands/200-number-of-islands-v5_OPTIMAL_EXECUTION_TIME_DFS.py) | - | - |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Iterative reversal | - | C++ | `O(n)` | `O(1)` | [code](reverse-linked-list.cpp) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | DFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v1_DFS.py) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v2_DFS.py) | - | - |
+| 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Kahn | v3 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v3_OPTIMAL_KAHN.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v1.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash map | v3 | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v3.py) | - | - |
