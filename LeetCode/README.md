@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 48 |
-| Implementations | 96 |
+| Problems Solved | 49 |
+| Implementations | 98 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 22 |
+| Medium | 23 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -51,9 +51,11 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Buy-sell state | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v2_OPTIMAL_GREEDY.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Reverse scan | v1-2 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1-2_REVERSE_SCAN.py) | - | - |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Matrices | Simulation | v1 | Python3 | `O(n^2)` | `O(n^2)` | [code](348-design-tic-tac-toe/348-design-tic-tac-toe-v1_SIMULATION.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v1 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v1-INTERVIEW-OPTIMAL.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v2 | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v2.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v4 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v4-OPTIMAL.py) | - | - |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Matrices | Counting | v2 **optimal** | Python3 | `O(1)` | `O(n)` | [code](348-design-tic-tac-toe/348-design-tic-tac-toe-v2_OPTIMAL_COUNTING.py) | - | - |
 | 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | Matrices | Neighbor check | v2 **optimal** | Python3 | `O(n * m)` | `O(1)` | [code](766-toeplitz-matrix/766-toeplitz-matrix-OPTIMAL-v2.py) | - | - |
 | 766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | Easy | Matrices | Neighbor check | v3 | Python3 | `O(n * m)` | `O(1)` | [code](766-toeplitz-matrix/766-toeplitz-matrix-v3.py) | - | - |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Matrices | Transpose | v1 **optimal** | Python3 | `O(n * m)` | `O(1)` | [code](867-transpose-matrix/867-transpose-matrix-OPTIMAL-v1.py) | - | - |
@@ -158,7 +160,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
+Brute force, simulation, counting, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -243,6 +245,8 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Heap | v1-2 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1-2_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Heap | v1-3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1-3_OPTIMAL_HEAP.py) | - | - |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Simulation | v1 | Python3 | `O(n^2)` | `O(n^2)` | [code](348-design-tic-tac-toe/348-design-tic-tac-toe-v1_SIMULATION.py) | - | - |
+| 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Counting | v2 **optimal** | Python3 | `O(1)` | `O(n)` | [code](348-design-tic-tac-toe/348-design-tic-tac-toe-v2_OPTIMAL_COUNTING.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hash map | - | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii.py) | - | - |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | Medium | Hash map | v2 **optimal** | Python3 | `O(n^2)` | `O(n^2)` | [code](454-4sum-ii/454-4sum-ii-v2-OPTIMAL.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Simulation | v1 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v1-INTERVIEW-OPTIMAL.py) | - | - |
