@@ -21,11 +21,11 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 49 |
-| Implementations | 98 |
+| Problems Solved | 50 |
+| Implementations | 101 |
 | Programming Languages | 3 |
 | Easy | 25 |
-| Medium | 23 |
+| Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
 | Published Instagram Posts | 5 |
@@ -144,7 +144,10 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | DFS | v1 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v1_DFS.py) | - | - |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | DFS | v2 | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v2_DFS.py) | - | - |
 | 797 | [All Paths From Source to Target](https://leetcode.com/problems/all-paths-from-source-to-target/) | Medium | Graphs | DFS | - | C++ | `O(2^n * n)` | `O(n)` | [code](all-paths-from-source-to-target.cpp) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | Graphs | DFS | v2 **optimal** | Python3 | `O(S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v2_OPTIMAL_DFS.py) | - | - |
 | 207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | Medium | Graphs | Kahn | v3 **optimal** | Python3 | `O(n + m)` | `O(n + m)` | [code](207-course-schedule/207-course-schedule-v3_OPTIMAL_KAHN.py) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | Graphs | Kahn | v1 | Python3 | `O(n * S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v1_KAHN.py) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | Graphs | Kahn | v1-2 | Python3 | `O(n * S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v1-2_KAHN.py) | - | - |
 ### Heuristics
 
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
@@ -280,6 +283,9 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | DFS | v2-2 | Python3 | `O(n + m)` | `O(n + m)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v2-2_DFS.py) | - | - |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | Easy | Union-find | v3 **optimal** | Python3 | `O((n + m) α(n))` | `O(n)` | [code](1971-find-if-path-exists-in-graph/1971-find-if-path-exists-in-graph-v3_OPTIMAL_UNION_FIND.py) | [solution](https://leetcode.com/problems/find-if-path-exists-in-graph/solutions/8628495/solution-unionfind-disjoint-set-union-ap-zgvi/) | [post](https://www.instagram.com/p/DgUbYgOgRxZ/) |
 | 2357 | [Make Array Zero by Subtracting Equal Amounts](https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/) | Easy | Hash set | v1 | Python3 | `O(n)` | `O(n)` | [code](2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts-v1.py) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | Kahn | v1 | Python3 | `O(n * S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v1_KAHN.py) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | Kahn | v1-2 | Python3 | `O(n * S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v1-2_KAHN.py) | - | - |
+| 3481 | [Apply Substitutions](https://leetcode.com/problems/apply-substitutions/) | Medium | DFS | v2 **optimal** | Python3 | `O(S)`<br>`S = substituted length` | `O(n + S)` | [code](3481-apply-substitutions/3481-apply-substitutions-v2_OPTIMAL_DFS.py) | - | - |
 ---
 
 ## ⭐ Support
