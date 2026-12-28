@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 51 |
-| Implementations | 105 |
+| Problems Solved | 52 |
+| Implementations | 107 |
 | Programming Languages | 3 |
-| Easy | 26 |
+| Easy | 27 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -45,6 +45,8 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Math | Pair scan and map lookup | - | C# | `O(n)` | `O(1)` | [code](13-roman-to-integer/RomanToIntProject/Solution.cs) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math | Combinatorics | v2 **optimal** | Python3 | `O(min(K, N - K))`<br>`N = m + n - 2`<br>`K = m - 1` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | Brute force | - | Python3 | `O(n * m)` | `O(1)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-BRUTEFORCE.py) | - | - |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Strings | Counting | v1 | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1_COUNTING.py) | - | - |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Strings | Counting | v1-2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1-2_OPTIMAL_COUNTING.py) | - | - |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Reverse | v2 **optimal** | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v2_OPTIMAL_REVERSE.py) | - | - |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Two pointers | v1 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1_TWO_POINTERS.py) | - | - |
@@ -252,6 +254,8 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sort | v2 | Python3 | `O(n log n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v2.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash map | v3 | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-v3.py) | - | - |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash set | v4 **optimal** | Python3 | `O(n)` | `O(n)` | [code](217-contains-duplicate/217-contains-duplicate-OPTIMAL-v4.py) | - | - |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | v1 | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1_COUNTING.py) | - | - |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Counting | v1-2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1-2_OPTIMAL_COUNTING.py) | - | - |
 | 252 | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/) | Easy | Sort and scan | v1 | Python3 | `O(n log n)` | `O(n)` | [code](252-meeting-rooms/252-meeting-rooms-v1.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Heap | v1 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1_HEAP.py) | - | - |
 | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | Heap | v1-2 | Python3 | `O(n log n)` | `O(n)` | [code](253-meeting-rooms-ii/253-meeting-rooms-ii-v1-2_HEAP.py) | - | - |
