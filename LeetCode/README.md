@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 50 |
-| Implementations | 101 |
+| Problems Solved | 51 |
+| Implementations | 105 |
 | Programming Languages | 3 |
-| Easy | 25 |
+| Easy | 26 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -45,7 +45,11 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Math | Pair scan and map lookup | - | C# | `O(n)` | `O(1)` | [code](13-roman-to-integer/RomanToIntProject/Solution.cs) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math | Combinatorics | v2 **optimal** | Python3 | `O(min(K, N - K))`<br>`N = m + n - 2`<br>`K = m - 1` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | Brute force | - | Python3 | `O(n * m)` | `O(1)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-BRUTEFORCE.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Reverse | v2 **optimal** | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v2_OPTIMAL_REVERSE.py) | - | - |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Two pointers | v1 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1_TWO_POINTERS.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Two pointers | v1-2 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1-2_TWO_POINTERS.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Two pointers | v1-3 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1-3_TWO_POINTERS.py) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Brute-force recursion | v1 | Python3 | `O(4^n * n)` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v1.py) | - | - |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Arrays | Two pointers | - | Python3 | `O(n)` | `O(1)` | [code](27-remove-element/remove-element.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
@@ -163,7 +167,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, counting, one pass, buy-sell state, reverse scan, digit reversal, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
+Brute force, simulation, counting, one pass, buy-sell state, reverse scan, digit reversal, reverse, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -223,6 +227,10 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Buy-sell state | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v2_OPTIMAL_GREEDY.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
 | 124 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | DFS | - | C++ | `O(n)` | `O(h)` | [code](binary-tree-maximum-path-sum.cpp) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | v1 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1_TWO_POINTERS.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | v1-2 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1-2_TWO_POINTERS.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two pointers | v1-3 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1-3_TWO_POINTERS.py) | - | - |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Reverse | v2 **optimal** | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v2_OPTIMAL_REVERSE.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Sort | v1 | Python3 | `O(n log n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v1-BRUTE-FORCE.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Union-find | v2 | Python3 | `O(n α(n))` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v2-GRAPH-UF.py) | - | - |
 | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Hash set | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](128-longest-consecutive-sequence/128-longest-consecutive-sequence-v3-OPTIMAL.py) | - | - |
