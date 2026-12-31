@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 54 |
-| Implementations | 109 |
+| Problems Solved | 55 |
+| Implementations | 110 |
 | Programming Languages | 3 |
-| Easy | 29 |
+| Easy | 30 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -125,6 +125,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | ID | Problem | Difficulty | Topic | Approach | Version | Language | Time-Complexity | Extra-Space | Source Code | LeetCode Solution | Instagram Post |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Math | Dynamic programming | v1 | Python3 | `O(n)` | `O(1)` | [code](70-climbing-stairs/70-climbing-stairs-v1.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Math | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | Strings | Backtracking | v2 | Python3 | `O(4^n / sqrt(n))` | `O(n)` | [code](22-generate-parentheses/22-generate-parentheses-v2.py) | - | - |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | KMP | **optimal** | Python3 | `O(n + m)` | `O(m)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLuHjLqAYqQ/) |
@@ -221,6 +222,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Digit sum | v1 | Python3 | `O(n)` | `O(1)` | [code](66-plus-one/66-plus-one-v1.py) | - | - |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Newton's method | v2 | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-v2.py) | - | - |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic programming | v1 | Python3 | `O(n)` | `O(1)` | [code](70-climbing-stairs/70-climbing-stairs-v1.py) | - | - |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.cpp) | - | - |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list.cpp) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two-pointer merge | **optimal** | Python3 | `O(m + n)` | `O(m + n)` | [code](88-merge-sorted-array/88-merge-sorted-array-OPTIMAL.py) | - | - |
