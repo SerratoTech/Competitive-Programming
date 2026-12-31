@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 53 |
-| Implementations | 108 |
+| Problems Solved | 54 |
+| Implementations | 109 |
 | Programming Languages | 3 |
-| Easy | 28 |
+| Easy | 29 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -58,6 +58,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | One pass | v3 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v3_ONE_PASS.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Buy-sell state | v2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v2_OPTIMAL_GREEDY.py) | - | - |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays | Reverse scan | v1-2 | Python3 | `O(n)` | `O(1)` | [code](121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock-v1-2_REVERSE_SCAN.py) | - | - |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Arrays | Digit sum | v1 | Python3 | `O(n)` | `O(1)` | [code](66-plus-one/66-plus-one-v1.py) | - | - |
 | 348 | [Design Tic-Tac-Toe](https://leetcode.com/problems/design-tic-tac-toe/) | Medium | Matrices | Simulation | v1 | Python3 | `O(n^2)` | `O(n^2)` | [code](348-design-tic-tac-toe/348-design-tic-tac-toe-v1_SIMULATION.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v1 **optimal** | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v1-INTERVIEW-OPTIMAL.py) | - | - |
 | 498 | [Diagonal Traverse](https://leetcode.com/problems/diagonal-traverse/) | Medium | Matrices | Simulation | v2 | Python3 | `O(m * n)` | `O(1)` | [code](498-diagonal-traverse/498-diagonal-traverse-v2.py) | - | - |
@@ -217,6 +218,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Layer fill | - | Python3 | `O(n^2)` | `O(1)` | [code](59-spiral-matrix-ii/59-spiral-matrix-ii.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Combinatorics | v2 **optimal** | Python3 | `O(min(K, N - K))`<br>`N = m + n - 2`<br>`K = m - 1` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Digit sum | v1 | Python3 | `O(n)` | `O(1)` | [code](66-plus-one/66-plus-one-v1.py) | - | - |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary search | **optimal** | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-OPTIMAL.py) | - | [post](https://www.instagram.com/p/DLwswn8gKZt/) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Newton's method | v2 | Python3 | `O(log x)` | `O(1)` | [code](69-sqrt/69-sqrt-v2.py) | - | - |
 | 82 | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | Medium | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list-ii/remove-duplicates-from-sorted-list-ii.cpp) | - | - |
