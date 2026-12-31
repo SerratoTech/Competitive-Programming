@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 52 |
-| Implementations | 107 |
+| Problems Solved | 53 |
+| Implementations | 108 |
 | Programming Languages | 3 |
-| Easy | 27 |
+| Easy | 28 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -47,6 +47,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Strings | Brute force | - | Python3 | `O(n * m)` | `O(1)` | [code](28-find-the-index-of-the-first-occurrence-in-a-string/28-find-the-index-of-the-first-occurrence-in-a-string-BRUTEFORCE.py) | - | - |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Strings | Counting | v1 | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1_COUNTING.py) | - | - |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Strings | Counting | v1-2 **optimal** | Python3 | `O(n)` | `O(1)` | [code](242-valid-anagram/242-valid-anagram-v1-2_OPTIMAL_COUNTING.py) | - | - |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Strings | Split | v1 | Python3 | `O(n)` | `O(n)` | [code](58-length-of-last-word/58-length-of-last-word-v1.py) | - | - |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Reverse | v2 **optimal** | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v2_OPTIMAL_REVERSE.py) | - | - |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | Strings | Vertical scan | - | C++ | `O(S)` | `O(1)` | [code](longest-common-prefix.cpp) | - | - |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Strings | Two pointers | v1 | Python3 | `O(n)` | `O(n)` | [code](125-valid-palindrome/125-valid-palindrome-v1_TWO_POINTERS.py) | - | - |
@@ -169,7 +170,7 @@ Approaches that appear in the index, in the order defined by `### Orden` in `AGE
 
 ### Techniques
 
-Brute force, simulation, counting, one pass, buy-sell state, reverse scan, digit reversal, reverse, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
+Brute force, simulation, counting, split, one pass, buy-sell state, reverse scan, digit reversal, reverse, vertical scan, pair scan, pair scan and map lookup, combinatorics, neighbor check, transpose, index mapping, flatten, NumPy reshape, diagonal groups, diagonal buckets, two pointers, two-pointer merge, digit sum, iterative reversal, two pointers and rotate, sort and scan, layer traversal, layer fill, in-place rotation, splice, interweave, recursion, brute-force recursion.
 
 ### Data Structures
 
@@ -212,6 +213,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | v1 | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v1_SORT.py) | - | - |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash map | v2 **optimal** | Python3 | `O(n * k log k)` | `O(n * k)` | [code](49-group-anagrams/49-group-anagrams-v2_OPTIMAL_SORT.py) | - | - |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Layer traversal | - | Python3 | `O(m * n)` | `O(1)` | [code](54-spiral-matrix/54-spiral-matrix.py) | - | - |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | Split | v1 | Python3 | `O(n)` | `O(n)` | [code](58-length-of-last-word/58-length-of-last-word-v1.py) | - | - |
 | 59 | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | Medium | Layer fill | - | Python3 | `O(n^2)` | `O(1)` | [code](59-spiral-matrix-ii/59-spiral-matrix-ii.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Dynamic programming | v1 | Python3 | `O(m * n)` | `O(m * n)` | [code](62-unique-paths/62-unique-paths-v1_DP.py) | - | - |
 | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | Combinatorics | v2 **optimal** | Python3 | `O(min(K, N - K))`<br>`N = m + n - 2`<br>`K = m - 1` | `O(1)` | [code](62-unique-paths/62-unique-paths-v2_OPTIMAL_COMBINATORICS.py) | - | - |
