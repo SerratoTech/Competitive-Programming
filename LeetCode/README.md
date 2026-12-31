@@ -21,10 +21,10 @@ Counts come from the LeetCode solutions already committed and pushed to GitHub. 
 
 | Metric | Count |
 |---|---:|
-| Problems Solved | 55 |
-| Implementations | 110 |
+| Problems Solved | 56 |
+| Implementations | 111 |
 | Programming Languages | 3 |
-| Easy | 30 |
+| Easy | 31 |
 | Medium | 24 |
 | Hard | 1 |
 | Published LeetCode Solutions | 3 |
@@ -138,6 +138,7 @@ Rows follow `### Orden` in `AGENTS.md`. The `Topic` column is the main subject o
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Sort and hash map | v1 | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v1.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Greedy hash map | v2 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v2-INTERVIEW-OPTIMAL.py) | - | - |
 | 954 | [Array of Doubled Pairs](https://leetcode.com/problems/array-of-doubled-pairs/) | Medium | Arrays | Greedy hash map | v3 **optimal** | Python3 | `O(n log n)` | `O(n)` | [code](954-array-of-doubled-pairs/954-array-of-doubled-pairs-v3-OPTIMAL.py) | - | - |
+| 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Trees | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](100-same-tree/100-same-tree-v1.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v1_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | DFS | v2 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v2_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Trees | BFS | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v3_OPTIMAL_BFS.py) | [solution](https://leetcode.com/problems/maximum-depth-of-binary-tree/solutions/8629874/optimal-solution-bfs-breadth-first-searc-ofmk/) | [post](https://www.instagram.com/p/DgYwLRjgWpj/) |
@@ -227,6 +228,7 @@ The same implementations, in one table, ordered only by problem ID and then by v
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | One pass | - | C++ | `O(n)` | `O(1)` | [code](remove-duplicates-from-sorted-list.cpp) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two-pointer merge | **optimal** | Python3 | `O(m + n)` | `O(m + n)` | [code](88-merge-sorted-array/88-merge-sorted-array-OPTIMAL.py) | - | - |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two pointers and rotate | v2 | Python3 | `O(m + n)` | `O(1)` | [code](88-merge-sorted-array/88-merge-sorted-array-v2.py) | - | - |
+| 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](100-same-tree/100-same-tree-v1.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v1 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v1_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | DFS | v2 | Python3 | `O(n)` | `O(h)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v2_DFS.py) | - | - |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | BFS | v3 **optimal** | Python3 | `O(n)` | `O(n)` | [code](104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree-v3_OPTIMAL_BFS.py) | [solution](https://leetcode.com/problems/maximum-depth-of-binary-tree/solutions/8629874/optimal-solution-bfs-breadth-first-searc-ofmk/) | [post](https://www.instagram.com/p/DgYwLRjgWpj/) |
